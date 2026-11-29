@@ -24,7 +24,7 @@ Read the site file, its `<slug>.json` companion beside it in `sites/`, and the r
 
 ## 3. Build the plan
 
-Follow the region's planning conventions in their own order: each factor, its limits, and the region-only tool that reads it, such as the visibility reports. The workspace-wide tools are read the same way in every region, each run with the site JSON as `--file` and the site's `tz` as `--tz`:
+Follow the region's planning conventions in their own order: each factor, its limits, and any region-only tool that reads it. The workspace-wide tools are read the same way in every region, each run with the site JSON as `--file` and the site's `tz` as `--tz`:
 
 - **Current.** `current.md` on every site, read the same way at every site whatever its current type; how the plan uses the answer follows the type the region's site conventions name.
 - **Current, tidal.** The day's slacks, sets and diveable windows at the bottom with `predict` and `window`, the fastest water above for the descent and ascent, and `at` at the entry and the exit time. A current prediction sets the slack; a tide station never does. Where the header reports no current station within reach, the plan states the slack as a starting point to confirm from the beach. This is the region's current factor, at the rank its planning conventions give it.
@@ -37,7 +37,8 @@ Follow the region's planning conventions in their own order: each factor, its li
   - **Surface current and water temperature.** At the dive area, from an ocean model: the drift on the surface swim and the water temperature at the surface. The tidal current at the site is `current.md`'s, and this block never sets a slack. Where no ocean model holds the water, the water temperature is the region file's.
   - **Weather and temperature.** At the entry point: air temperature and what it feels like, sky, rain, visibility and fog, and thunder, with its call on fog and thunder.
   - **Hazards and warnings.** Every NWS alert in effect over the day for the zones holding the entry and the dive area, with the band it puts on the dive.
-- **Satellite visibility.** `satellite_viz.md`'s `at --file` on every site, with the dive date: the recent days of water clarity off the site ranked against the site's own history, the light depth, and the rain at the entry before the dive. A site whose `viz` section says it has no satellite water reads that, and the rain alone. Where the header asks for the extract again, run it before reading. It is informational in every region, read beside the region's visibility reports where it has them.
+- **Satellite visibility.** `satellite_viz.md`'s `at --file` on every site, with the dive date: the recent days of water clarity off the site ranked against the site's own history, the light depth, and the rain at the entry before the dive. A site whose `viz` section says it has no satellite water reads that, and the rain alone. Where the header asks for the extract again, run it before reading. It is informational in every region.
+- **Recent reports.** `site_info.md`'s `recent --file` on every site, which finds the site's record in each source and names it in the header: the latest reports on those records, each with its date, the visibility in metres and what the diver noted of the water and the entry, and the reports from its nearby sites. `feed` gives every site's latest report, the water around a site with no recent report of its own. A report older than about a week is stale, and a report from the same tide phase weighs more. Where a header names a record that is another site, or the matching refuses, find the right record as the `create-dive-site` skill's research tools step does and name it by hand beside `--file`. Informational in every region: it sets expectations and gear, and a hazard a report names at the entry (drift logs, surge, a closure) goes beside the factor it concerns.
 - **Past dives.** `subsurface_log.md`, the site's earlier dives: depths reached, notes, hazards hit, and how the current ran.
 
 Beyond them:
@@ -79,7 +80,8 @@ Beyond them:
 | **Waves** | Height, period and direction, the swell, and the call, with the grid point's distance where it is flagged |
 | **Surface current** | The ocean model's surface drift and its effect on the surface swim, where the block reads |
 | **Warnings** | Every alert in effect over the dive with its band, or none |
-| **Visibility** | Recent visibility reports where the region has them; the satellite's band, light depth and the latest reading's age where the site has satellite water, with the transparency where the site reads it; and the rain call before the dive where the site carries one |
+| **Satellite visibility** | The satellite's band, light depth and the latest reading's age where the site has satellite water, with the transparency where the site reads it; and the rain call before the dive where the site carries one |
+| **Recent reports** | The site's latest reports with their dates: the visibility in metres and what each notes of the water and the entry, and the nearby sites' where the site has none recent |
 | **Temperature** | The water temperature: the forecast's surface reading where it has one, the region file's otherwise |
 | **Route** | The dive from entry to exit in order: the far leg, the features and their depth, the turn, the return, the safety stop |
 | **Hazards on the day** | The site's hazards that apply to this plan, and any local rule that binds it |

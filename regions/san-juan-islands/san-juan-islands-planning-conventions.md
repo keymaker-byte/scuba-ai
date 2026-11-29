@@ -10,7 +10,6 @@ The islands sit at the junction of three open straits, with the exchange between
    - **Swell.** The south shores of San Juan and Lopez face the open Strait of Juan de Fuca, and Pacific swell runs up it to break on their beaches and the southern Haro Strait shore under a light local breeze, from distant ocean weather. The forecast's waves read the open strait several km offshore, so for a site on these shores the swell is judged from that reading beside the coastal waters forecast below, recent local reports, and the beach itself. Large ships in Haro Strait raise short-lived rollers on the shore as well.
    - **Source.** The NWS Seattle coastal waters forecast, read for its zones for the eastern Strait of Juan de Fuca and the northern inland waters including the San Juan Islands: wind and wave height over open water. No tool reads it; it is checked by hand.
 3. **Viz** (informational). Won't stop the dive, but sets expectations and gear (torch, reel).
-   - **Tool.** `pnwdiving_viz.md`, the site's recent reports, weighted by recency.
 
 Alongside the conditions, every plan carries:
 

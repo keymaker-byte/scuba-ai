@@ -11,4 +11,3 @@ Ordered by what actually kills a dive plan in the strait:
 2. **Current** (secondary). Nearly every shore site here is a slack-tide dive, and the window, not the site, is the plan. Current in the open channel runs strong, up to 1 to 1.5 m/s, though many shore sites sit in the lee of a point or bluff and see much less.
    - **Two layers.** The strait carries a real two-layer estuarine circulation, fresher water flowing out toward the Pacific near the surface and saltier water flowing in underneath, so the set at working depth can run opposite to the surface. The tide's own current is all the tool predicts.
 3. **Viz** (informational). Won't stop the dive, but sets expectations and gear (torch, reel).
-   - **Tool.** `pnwdiving_viz.md`, the site's recent reports, weighted by recency.
