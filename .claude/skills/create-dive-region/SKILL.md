@@ -55,7 +55,7 @@ A site's `region` field is only a lookup key into this object; `map.html` reads 
 
 ## Templates
 
-One template per file. A conventions file that relies on a section of the region file (a subarea's own behaviour) links to it.
+One template per file. The three files are always read together, so a conventions file never references the region file: it states its own rule and leaves the region file's sections to speak for themselves.
 
 ### `<slug>.md`, the region file
 
