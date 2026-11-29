@@ -29,6 +29,27 @@
     "shore_span_m": 250
   },
 
+  "satellite_viz": {
+    // Each region's own limits (its margin off the shore, its reach, its rain call) are held in the tool,
+    // measured for its water, and written into every site JSON's viz section at extract. These are the
+    // limits a plan reads the site's history with.
+    "pixels": 12,                  // the nearest this many pixels clear of the shore are read. Default 12.
+    "min_pixels": 3,               // clear pixels a pass needs to count as a reading. Default 3.
+    "min_history_days": 30,        // readings a site's history needs before a reading is banded. Default 30.
+    "history_stale_days": 60,      // days after an extract past which a plan asks for it again. Default 60.
+    "clearer_below_pct": 25,       // percentile under which a reading is clearer than usual. Default 25.
+    "hazier_above_pct": 75,        // percentile above which it is hazier than usual. Default 75.
+    "hazy_above_pct": 90,          // percentile above which it is hazy. Default 90.
+    "stale_days": 3,               // days before the dive date past which the latest reading is stale. Default 3.
+    "rain_model": "ecmwf_ifs",     // Open-Meteo model the rain is read from. Default ecmwf_ifs.
+    // ERDDAP griddap datasets with a kd_490 variable on (time, altitude, latitude, longitude), on one
+    // grid, read in turn and combined day by day. Default NOAA-20 and NOAA-21 VIIRS, 750 m Sector US00.
+    "datasets": [
+      {"name": "NOAA-20 VIIRS", "server": "https://coastwatch.noaa.gov/erddap", "id": "noaacwN20VIIRSkd490SectorUSDaily"},
+      {"name": "NOAA-21 VIIRS", "server": "https://coastwatch.noaa.gov/erddap", "id": "noaacwN21VIIRSkd490SectorUSDaily"}
+    ]
+  },
+
   "pnwdiving_viz": {
     // hours the PNW Diving home page is kept before it is fetched again; --refresh skips it. Default 6.
     "cache_hours": 1,

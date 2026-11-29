@@ -37,6 +37,7 @@ Follow the region's planning conventions in their own order: each factor, its li
   - **Surface current and water temperature.** At the dive area, from an ocean model: the drift on the surface swim and the water temperature at the surface. The tidal current at the site is `current.md`'s, and this block never sets a slack. Where no ocean model holds the water, the water temperature is the region file's.
   - **Weather and temperature.** At the entry point: air temperature and what it feels like, sky, rain, visibility and fog, and thunder, with its call on fog and thunder.
   - **Hazards and warnings.** Every NWS alert in effect over the day for the zones holding the entry and the dive area, with the band it puts on the dive.
+- **Satellite visibility.** `satellite_viz.md`'s `at --file` on every site, with the dive date: the recent days of water clarity off the site ranked against the site's own history, the light depth, and the rain at the entry before the dive. A site whose `viz` section says it has no satellite water reads that, and the rain alone. Where the header asks for the extract again, run it before reading. It is informational in every region, read beside the region's visibility reports where it has them.
 - **Past dives.** `subsurface_log.md`, the site's earlier dives: depths reached, notes, hazards hit, and how the current ran.
 
 Beyond them:
@@ -78,7 +79,8 @@ Beyond them:
 | **Waves** | Height, period and direction, the swell, and the call, with the grid point's distance where it is flagged |
 | **Surface current** | The ocean model's surface drift and its effect on the surface swim, where the block reads |
 | **Warnings** | Every alert in effect over the dive with its band, or none |
-| **Visibility and temperature** | Recent visibility reports, and the water temperature: the forecast's surface reading where it has one, the region file's otherwise |
+| **Visibility** | Recent visibility reports where the region has them; the satellite's band, light depth and the latest reading's age where the site has satellite water, with the transparency where the site reads it; and the rain call before the dive where the site carries one |
+| **Temperature** | The water temperature: the forecast's surface reading where it has one, the region file's otherwise |
 | **Route** | The dive from entry to exit in order: the far leg, the features and their depth, the turn, the return, the safety stop |
 | **Hazards on the day** | The site's hazards that apply to this plan, and any local rule that binds it |
 

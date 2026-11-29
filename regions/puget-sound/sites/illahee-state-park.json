@@ -745,5 +745,25 @@
       ],
       "bad": []
     }
+  },
+  "viz": {
+    "water_type": "green-coastal",
+    "runoff": "none",
+    "overrides": {},
+    "extract_point": {
+      "lat": 47.600492,
+      "lon": -122.593673,
+      "extracted": "2026-11-29T05:18:12Z",
+      "min_shore_km": 1.0,
+      "radius_km": 4.0,
+      "max_pixels": 12,
+      "datasets": [
+        "noaacwN20VIIRSkd490SectorUSDaily",
+        "noaacwN21VIIRSkd490SectorUSDaily"
+      ]
+    },
+    "status": "too_narrow",
+    "pixels": [],
+    "history": {}
   }
 }

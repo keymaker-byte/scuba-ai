@@ -704,5 +704,25 @@
         "ENE"
       ]
     }
+  },
+  "viz": {
+    "water_type": "green-coastal",
+    "runoff": "river",
+    "overrides": {},
+    "extract_point": {
+      "lat": 47.380753,
+      "lon": -122.969831,
+      "extracted": "2026-11-29T05:18:39Z",
+      "min_shore_km": 1.0,
+      "radius_km": 4.0,
+      "max_pixels": 12,
+      "datasets": [
+        "noaacwN20VIIRSkd490SectorUSDaily",
+        "noaacwN21VIIRSkd490SectorUSDaily"
+      ]
+    },
+    "status": "too_narrow",
+    "pixels": [],
+    "history": {}
   }
 }

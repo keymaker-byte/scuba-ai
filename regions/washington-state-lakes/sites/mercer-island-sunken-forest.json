@@ -186,5 +186,18 @@
       ],
       "bad": []
     }
+  },
+  "viz": {
+    "water_type": "lake",
+    "runoff": "none",
+    "overrides": {},
+    "extract_point": {
+      "lat": 47.533165,
+      "lon": -122.213904,
+      "extracted": "2026-11-29T06:20:28Z"
+    },
+    "status": "skipped",
+    "pixels": [],
+    "history": {}
   }
 }
