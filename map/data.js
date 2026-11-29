@@ -2072,6 +2072,25 @@ window.MAP_DATA = {
       }
     },
     {
+      "slug": "les-davis-pier",
+      "name": "Les Davis Pier",
+      "region": "puget-sound",
+      "type": "shore",
+      "file": "regions/puget-sound/sites/les-davis-pier.md",
+      "site": {
+        "lat": 47.284782,
+        "lon": -122.483209
+      },
+      "entry": {
+        "lat": 47.28412,
+        "lon": -122.484223
+      },
+      "parking": {
+        "lat": 47.283239,
+        "lon": -122.48257
+      }
+    },
+    {
       "slug": "lime-kiln-point",
       "name": "Lime Kiln Point",
       "region": "san-juan-islands",
