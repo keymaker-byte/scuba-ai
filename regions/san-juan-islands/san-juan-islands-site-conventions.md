@@ -6,10 +6,10 @@ These conventions apply to every site file written in this region.
 
 Read in full for every site file.
 
-- **Sources.**
-  - [NW Dive Club](https://nwdiveclub.com/viewforum.php?f=6), community write-ups of how a site is dived: the entry, what's worth seeing, what to expect. Read it through the Wayback Machine (`https://archive.org/wayback/available?url=<page>`, then `curl --compressed` the snapshot), and confirm the snapshot holds the full thread.
-  - [The Perfect Dive](https://web.archive.org/web/20220413053905/http://theperfectdive.com/DEF-SiteList.asp), a defunct catalog of Pacific Northwest sites, frozen around 2022: dive type, difficulty, entry and attractions per site, including several lesser-known sites. Read this pinned snapshot with `curl --compressed`.
-  - [Emerald Diving](https://www.emeralddiving.com/local_sites_sj.html), a diver's own guide to boat sites across the islands and Rosario Strait, one page per site with its location, depth, conditions and life. Read it live.
+- **Web Sources.**
+  - [NW Dive Club](https://nwdiveclub.com/viewforum.php?f=6), community write-ups of how a site is dived: the entry, what's worth seeing, what to expect.
+  - [The Perfect Dive](https://web.archive.org/web/20220413053905/http://theperfectdive.com/DEF-SiteList.asp), a defunct catalog of Pacific Northwest sites, frozen around 2022: dive type, difficulty, entry and attractions per site, including several lesser-known sites.
+  - [Emerald Diving](https://www.emeralddiving.com/local_sites_sj.html), a diver's own guide to boat sites across the islands and Rosario Strait, one page per site with its location, depth, conditions and life.
   - [San Juan Islands National Wildlife Refuge](https://www.fws.gov/refuge/san-juan-islands), which islands and rocks are refuge, closed to landing with their surrounding water closed to watercraft. Checked for every site near a rock or islet.
 
 ## Depth

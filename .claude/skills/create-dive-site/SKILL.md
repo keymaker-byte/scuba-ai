@@ -11,7 +11,7 @@ This skill holds what applies in every region: the order of the work, the worksp
 
 ## Ground rules, for every step
 
-- **Stop on a failed source.** A tool error, an unreachable API, a page that won't load or has only a broken archived copy: stop, tell the user what failed and what it was meant to provide, and wait. Never write the file around the gap or present it as complete.
+- **Stop on a failed tool.** A workspace tool's error or an unreachable API behind it: stop, tell the user what failed and what it was meant to provide, and wait. Never write the file around the gap or present it as complete. A research web page follows the Web access steps: one that fails all of them goes in the ledger and the summary's Unreached pages, and the run goes on.
 - **Behaviour, never numbers, from community sources.** Their depths sit at an unrecorded tide and their slack times carry no station nor normalization.
 - **Reasoning in chat, facts in the file.** Station checks, how sure a figure is, and conflicts between sources all go in chat. The file carries only the best figure produced.
 
@@ -74,19 +74,19 @@ Run each of these, then every tool the site conventions' Region Specific Researc
 
 ### 4.2 Research sources
 
-Read every source under the site conventions' Region Specific Research Sources: search inside it for this site and read every hit in full. Confirm an archived snapshot holds the whole page before relying on it. Guides the user supplies count as a source here; re-derive their current and depth figures by the region's conventions, and verify their access, parking, fees and closures against a recent report.
+Read every website under the site conventions' Region Specific Research Web Sources: search inside it for this site and read every hit in full, each page by the Web access steps. They are the starting points, the websites known to hold this region's sites, and the open web in 4.3 goes on past them. Guides the user supplies count as a source here; re-derive their current and depth figures by the region's conventions, and verify their access, parking, fees and closures against a recent report.
 
-Done when every source has been searched and every hit read, or reported as having nothing.
+Done when every source has been searched and every hit read or recorded as unreachable, or the source recorded as having nothing.
 
 ### 4.3 The open web
 
 - **Search wide.** Many distinct queries, thorough mode, in parallel: every name variant (former names, the park, the point, the pier, the street); trip reports and forum threads; access (the managing agency, hours, fees, gates, closures, road and bridge work, towing); incidents (accidents, rescues, sheriff and coast guard reports); marine life (galleries, critter reports). Continue until new queries stop turning up new pages.
-- **Read deep.** Open every relevant result in full; a snippet is a pointer. On a failed fetch, try the page directly, then an archived copy, then stop and ask the user to paste it or confirm it is out of reach.
-- **Keep a ledger.** Every page found, whether read, and what it contributed or why it was set aside. Show it in chat at the end.
+- **Read deep.** Open every relevant result in full, by the Web access steps; a snippet is a pointer.
+- **Keep a ledger.** Every page found, which step read it or that it was unreachable, and what it contributed or why it was set aside. Show it in chat at the end.
 - **Surface conflicts.** Two sources disagreeing on a fact for the file go to the user before choosing; one that can't be settled is stated conservatively.
 - **Test against what is established.** Before adding a behaviour or hazard from a report, check whether the file already explains it.
 
-Done when searches stop producing new pages, every relevant page is read or reported unreadable, and the ledger is shown.
+Done when searches stop producing new pages, every relevant page is read or recorded as unreachable, and the ledger is shown.
 
 ## 5. Depth
 
@@ -197,6 +197,7 @@ Close the run with a short summary in chat, after the merge, as bold-led bullets
 - **Decisions made.** Each conflict between sources and how it was settled.
 - **Gaps.** Figures or information that was not established.
 - **Sources used.** Source that contributed to the file and what did they contribute.
+- **Unreached pages.** Every page that failed every Web access step: its URL, what each step gave, and the section of the file it would have fed. Left out when every page was read.
 
 ## Template
 
