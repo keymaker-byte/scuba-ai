@@ -11,7 +11,6 @@ These conventions apply to every site file written in this region.
 ## Depth
 
 - **Datum.** Every depth is normalized to MLLW, mean lower low water, the datum NOAA's charts and its tide and current predictions use for this coast. Its name in the tools and in a site JSON's `seabed_datum` is `MLLW`.
-- **Tide station.** On the same side of any sill as the site.
 
 ## Current
 

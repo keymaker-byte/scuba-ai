@@ -119,7 +119,7 @@ Read in full for every site file.
 ## Depth
 
 - **Datum.** The fixed datum depth is normalized to here and why; or the lake's surface, or none, with the reason a plain observed depth is true here. It names the datum's name from `tools/lib/datums.py` (`MLLW`, `CHS`, `LAKE` or `NONE`), the one every site JSON's `seabed_datum` in the region carries and its tide stations are on.
-- **Topic.** Optional, one bullet per region-specific rule: how a tide station is chosen in this water, a reach where the bathymetry thins out, a region-only depth tool.
+- **Topic.** Optional, one bullet per region-specific rule: a reach where the bathymetry thins out, a region-only depth tool.
 
 ## Current
 

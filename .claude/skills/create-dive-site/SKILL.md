@@ -7,7 +7,7 @@ description: This skill should be used when the user asks to create a new dive s
 
 Produce `regions/<region>/sites/<slug>.md` from the template at the bottom and its `<slug>.json` beside it, plus its bookkeeping, then have a fresh agent audit the prose. Most of the work is pinning numbers down against live sources; the writing comes last.
 
-This skill holds what applies in every region: the order of the work, the workspace-wide tools and how each is used, the rules that turn tool output into the file, and the template. The workspace-wide tools are `depth.md`, `tide.md`, `current.md`, `shore_exposure.md`, `subsurface_log.md` and `diversatlas.md`, run in every region as the steps below say. The region's site conventions file holds only what is specific to the region: its datum, its current type, its own research sources and any tool used only there, how a tide station is chosen in its water, and the reaches that behave differently.
+This skill holds what applies in every region: the order of the work, the workspace-wide tools and how each is used, the rules that turn tool output into the file, and the template. The workspace-wide tools are `depth.md`, `tide.md`, `current.md`, `shore_exposure.md`, `subsurface_log.md` and `diversatlas.md`, run in every region as the steps below say. The region's site conventions file holds only what is specific to the region: its datum, its current type, its own research sources and any tool used only there, and the reaches that behave differently.
 
 ## Ground rules, for every step
 
@@ -92,7 +92,7 @@ Done when searches stop producing new pages, every relevant page is read or repo
 Produce every depth figure on the region's datum, the one the site conventions' Depth section names, by the rules below and any region-specific rule the Depth section adds.
 
 - **Seabed depth.** `depth.md` at the dive area coordinate, on the region's datum: the `seabed_m` step 3 wrote, stated in the Coordinates row.
-- **Tide station.** On a tidal datum (`MLLW`, `CHS`), a `tide.md` station on that datum in the same body of water as the site, found with `stations --near --datum <K>`, its name and position verified; the site conventions add how a station is chosen in the region's own water. The station is a working input for the figures below and stays out of the site file. `LAKE` and `NONE` take no station, and their Depth section carries no Tide typical range or Tidal swing bullet.
+- **Tide station.** On a tidal datum (`MLLW`, `CHS`), a `tide.md` station on that datum in the same body of water as the site, found with `stations --near --datum <K>`, its name and position verified. The station is a working input for the figures below and stays out of the site file. `LAKE` and `NONE` take no station, and their Depth section carries no Tide typical range or Tidal swing bullet.
 - **Tide typical range.** `tide.md`'s `range` at the station for the current year: the median and the largest daily range, and the year's span, written as the Depth section's Tide typical range bullet.
 - **Depth range.** The dive log's maximum depths and the research sources. On a tidal datum each logged maximum is normalized to the datum with `tide.md`'s `normalize` at the moment it was reached, taken from the dive's profile; on `LAKE` and `NONE` the logged depth stands as it is.
 - **The arithmetic.** Tide height is signed, negative on a minus tide, and the same on every datum:

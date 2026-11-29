@@ -15,7 +15,6 @@ Read in full for every site file.
 ## Depth
 
 - **Datum.** Every depth is normalized to MLLW, mean lower low water, the datum NOAA's charts and tide predictions use for these waters. Its name in the tools and in a site JSON's `seabed_datum` is `MLLW`.
-- **Tide station.** On the same channel or shore as the site. The islands carry a dense network of subordinate tide stations, so the nearest station often sits across a pass or on another island's shore; where it does, the nearest one on the site's own side of the pass governs.
 
 ## Current
 
