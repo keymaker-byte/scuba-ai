@@ -57,6 +57,23 @@ Use these tools when writing a new region file, a new dive site file, planning a
 
 If a tool errors out, an API is unreachable, or a site is down, stop and report it to the user rather than working around it. Never substitute a cached value, a plausible estimate, a different station, or a different bin to paper over the gap, and never present a plan or a site file as complete when a source it depends on failed. Say plainly what failed and what it was supposed to provide, and wait for the user before continuing. This matters because a plan built on partial data looks exactly like one built on complete data. A missing current window or a silently skipped tide check does not announce itself in the output, and by the time it matters it is a diver in the water holding a plan that was never actually checked.
 
+A web page read for research is the exception, and follows Web access below.
+
+## Web access: every page by every route
+
+Whenever a task reads the web, writing a region or a site, planning a dive, or answering a question, every page is reached by these steps, in this order, each tried only when the one before it fails. A step fails on an error, a refusal, a timeout, a block or captcha page, a login or cookie wall, an empty or script-only page, or a page cut short.
+
+1. **WebFetch.** The WebFetch tool, or the `web-fetch` agent where there is none.
+2. **curl.** `curl --compressed -L` with a current desktop browser's User-Agent, the page's own text read out of the HTML.
+3. **An archived copy.** `https://archive.org/wayback/available?url=<page>` for the newest snapshot, read with `curl --compressed`, and kept only when it holds the whole page.
+4. **A real browser, last.** The page opened in Chrome through Claude in Chrome, then in Safari, then in Firefox, each driven through computer use where no extension reaches it, and its rendered text read.
+
+- **Same page, another way in.** Each step reads the same page, never a different page standing in for it.
+- **An unreachable page never stops the work.** A page that fails all four is recorded with what each step gave, and the work goes on without it, never pausing to ask the user. Nothing from it goes into a file or a plan.
+- **Called out at the end.** The closing report or answer lists every unreachable page: its URL, what each step gave, and what it would have fed.
+- **Note the step.** A research ledger notes which step read each page.
+- **Workspace tools stay strict.** The steps cover research web pages alone; a workspace tool's failure, or the service behind it, still stops the work as the Tools section says.
+
 ## Units convention: use metric
 
 - **Use metric.** Bar, metres, litres, celsius.

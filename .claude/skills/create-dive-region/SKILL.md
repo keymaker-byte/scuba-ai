@@ -34,11 +34,11 @@ Research should find at minimun:
 - Local dive shops and air fills.
 - The local emergency number and every operating hyperbaric recompression chamber that could plausibly serve this region.
 
-If a search turns up a page that looks relevant but won't load, an archived copy that's broken, or a fetch that's blocked, stop rather than writing the files around the gap. Tell the user what turned up and what wouldn't come through, and ask them to paste the content in, or confirm it's out of reach for them too, before continuing. Never present the files as complete over a gap like this, especially the emergency section: a wrong or missing chamber is not a cosmetic gap.
+Every page is read by the Web access steps. One that fails all of them is noted, the research goes on, and it is listed in the closing report.
 
 ## 3. Write the files
 
-Follow each file's template at the bottom of this skill for structure and section order. Omit a section the template marks optional only when the region genuinely has nothing for it. Name a tool by its file, `tool_name.md`, wherever it is used, never by its script or a command; the tool's own file holds how to run it. The conventions files hold only what is specific to the region: the workspace-wide tools, and how they are run, live in the `create-dive-site` and `create-dive-plan` skills, and a region names one only for a region-specific rule about how it reads there. Every region-only tool and source lives in the convention that uses it: each tool in its own **Tool** bullet, and the sources under a **Sources** bullet, one sub-bullet each. Leave the "Sites currently covered" table with its header row only; the `create-dive-site` skill adds a row there the first time a site is written into this region.
+Follow each file's template at the bottom of this skill for structure and section order. Omit a section the template marks optional only when the region genuinely has nothing for it. Name a tool by its file, `tool_name.md`, wherever it is used, never by its script or a command; the tool's own file holds how to run it. The conventions files hold only what is specific to the region: the workspace-wide tools, and how they are run, live in the `create-dive-site` and `create-dive-plan` skills, and a region names one only for a region-specific rule about how it reads there. Every region-only tool and source lives in the convention that uses it: each tool in its own **Tool** bullet, and the websites under a **Web Sources** bullet, one sub-bullet each. Leave the "Sites currently covered" table with its header row only; the `create-dive-site` skill adds a row there the first time a site is written into this region.
 
 ## 4. Bookkeeping, once the files exist
 
@@ -52,6 +52,10 @@ A new region isn't done until it's discoverable from both places that index it. 
 ```
 
 A site's `region` field is only a lookup key into this object; `map.html` reads a site's region name and steering-file link from here rather than deriving either from the slug. Keep both the README table and this entry current whenever a region is added or its display name or file path changes.
+
+## 5. Closing report
+
+Close the run in chat with the files written and the bookkeeping done, then every unreachable page: its URL, what each Web access step gave, and the section of the files it would have fed. An unreached page behind the Emergency section comes first, since a missing chamber is the gap that matters most.
 
 ## Templates
 
@@ -113,8 +117,8 @@ These conventions apply to every site file written in this region.
 Read in full for every site file.
 
 - **Tool.** Optional, a region-only research tool, how the site is found in it, and what it gives a site file. One bullet per tool.
-- **Sources.** Optional; omit when the region has no websites of its own.
-  - [Source name](url), what it is and holds, and how to read it (a pinned archive snapshot, a Wayback Machine lookup).
+- **Web Sources.** Optional; omit when the region has no websites of its own. The starting points a site's research reads first, ahead of the open web.
+  - [Source name](url), what it is and holds, and what a site file takes from it.
 
 ## Depth
 
