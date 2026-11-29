@@ -7,7 +7,7 @@ description: This skill should be used when the user asks to create a new dive s
 
 Produce `regions/<region>/sites/<slug>.md` from the template at the bottom and its `<slug>.json` beside it, plus its bookkeeping, then have a fresh agent audit the prose. Most of the work is pinning numbers down against live sources; the writing comes last.
 
-This skill holds what applies in every region: the order of the work, the workspace-wide tools and how each is used, the rules that turn tool output into the file, and the template. The workspace-wide tools are `depth.md`, `tide.md`, `current.md`, `shore_exposure.md`, `subsurface_log.md` and `site_info.md`, run in every region as the steps below say. The region's site conventions file holds only what is specific to the region: its datum, its current type, its own research sources and any tool used only there, and the reaches that behave differently.
+This skill holds what applies in every region: the order of the work, the workspace-wide tools and how each is used, the rules that turn tool output into the file, and the template. The workspace-wide tools are `depth.md`, `tide.md`, `current.md`, `shore_exposure.md`, `logbook.md` and `site_info.md`, run in every region as the steps below say. The region's site conventions file holds only what is specific to the region: its datum, its current type, its own research sources and any tool used only there, and the reaches that behave differently.
 
 ## Ground rules, for every step
 
@@ -69,7 +69,7 @@ Three passes, each finished before the next starts.
 
 Run each of these, then every tool the site conventions' Region Specific Research section names. Done when each has produced its result or been reported as failed.
 
-- **`subsurface_log.md`.** The site's dives, matched by name and logged position; a dive matching only one is checked, and confirmed with the user when unclear. Their depths, times, temperatures, visibility, current felt and notes feed every section.
+- **`logbook.md`.** The site's dives, matched by name and logged position; a dive matching only one is checked, and confirmed with the user when unclear. Their depths, times, temperatures, visibility, current felt and notes feed every section.
 - **`site_info.md`, its historical side.** `record --file` on the site JSON: its record in every community source, found by pin and by name and printed in full, each with how it was matched and its pin's distance from the dive area. Keep the ones whose description is this site, confirmed with the user when unclear. Where a source finds none, as for a site known by another name than its slug, or a match is another site, look by hand with `near --file` and `search` with every name variant, and read the right record named beside `--file`. They give a second pin, entry, parking, landmarks, access, life and hazards.
 
 ### 4.2 Research sources
@@ -108,7 +108,7 @@ Produce every depth figure on the region's datum, the one the site conventions' 
 Produce every current figure by the current type the site conventions' Current section names, the rules below, and any reach the Current section describes.
 
 - **Extract.** Every site, whatever its current type: once the dive area coordinate holds, `current.md`'s `extract --site` on the site JSON, at the tool's default height above the seabed, attaches the site's constants. On `LAKE` the extract holds no tidal current, and every prediction from it is 0 m/s. A coordinate the tool refuses, on land or in water outside its coverage, stops the site: report it and wait.
-- **Tidal.** The extract's predictions give the Flood, Ebb and Diveable window bullets: slack, set, peak speeds and the windows under the threshold. `subsurface_log.md` gives the set and strength actually felt at the site.
+- **Tidal.** The extract's predictions give the Flood, Ebb and Diveable window bullets: slack, set, peak speeds and the windows under the threshold. `logbook.md` gives the set and strength actually felt at the site.
 - **No station within reach.** Where `current.md`'s header reports no current station within reach, the prediction is the tidal database's own, and the prose states its timing as a starting point to verify on the day.
 - **Wind driven.** The extract goes with the site JSON for planning, its tidal set a data point beside the wind. The Usual set and Drivers bullets come from the research sources' descriptions of the site and the log's own dives there, taken as behaviour and cross-checked between sources. A set no source pins to one direction is written in general terms (it runs either way along the reef, varying with the day); a bullet with nothing to say is dropped.
 

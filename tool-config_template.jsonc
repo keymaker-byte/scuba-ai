@@ -9,10 +9,14 @@
   // for one: NWS (required, the forecast stops without it), NCEI and OpenStreetMap downloads, MediaWiki.
   "user_agent_email": "<your-email>@example.com",
 
-  "subsurface_log": {
-    // The Subsurface logbook the dive log tool reads (never writes). The SUBSURFACE_XML environment
-    // variable, when set, takes its place.
-    "file": "~/Library/Application Support/Subsurface/<your-log>.xml"
+  "logbook": {
+    // One section per dive log source the logbook tool reads (never writes). A source with no
+    // section, or whose file is missing, is left out.
+    "subsurface": {
+      // The logbook Subsurface saves. The SUBSURFACE_XML environment variable, when set, takes
+      // its place.
+      "file": "~/Library/Application Support/Subsurface/<your-log>.xml"
+    }
   },
 
   "current": {
