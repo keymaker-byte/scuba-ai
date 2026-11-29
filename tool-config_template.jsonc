@@ -9,10 +9,14 @@
   // for one: NWS (required, the forecast stops without it), NCEI and OpenStreetMap downloads, MediaWiki.
   "user_agent_email": "<your-email>@example.com",
 
-  "subsurface_log": {
-    // The Subsurface logbook the dive log tool reads (never writes). The SUBSURFACE_XML environment
-    // variable, when set, takes its place.
-    "file": "~/Library/Application Support/Subsurface/<your-log>.xml"
+  "logbook": {
+    // One section per dive log source the logbook tool reads (never writes). A source with no
+    // section, or whose file is missing, is left out.
+    "subsurface": {
+      // The logbook Subsurface saves. The SUBSURFACE_XML environment variable, when set, takes
+      // its place.
+      "file": "~/Library/Application Support/Subsurface/<your-log>.xml"
+    }
   },
 
   "current": {
@@ -50,12 +54,6 @@
     ]
   },
 
-  "pnwdiving_viz": {
-    // hours the PNW Diving home page is kept before it is fetched again; --refresh skips it. Default 6.
-    "cache_hours": 1,
-    // The IANA zone the reports are dated in, overridden with --tz. Default America/Los_Angeles.
-    "default_tz": "America/Los_Angeles"
-  },
 
   "forecast": {
     // Wind call, m/s sustained at 10 m, read against the site's sectors:
@@ -104,13 +102,26 @@
     "ocean_model": "meteofrance_currents"      // default meteofrance_currents, Mercator SMOC at about 8 km
   },
 
-  "diversatlas": {
-    // Required: the Divers Atlas API key. The tool stops without it, and a 401 means it is no longer valid.
-    "api_key": "<required>"
-  },
+  "site_info": {
+    // What community sources say about a dive site, each source kept under tools/db/site_info/<source>/.
+    // Hours a copy is kept before it is downloaded again, in this section for every source, or in a
+    // source's own subsection below for that source alone; --refresh skips them all.
+    "catalogue_hours": 24,  // a source's list of sites. Default 24.
+    "record_hours": 24,     // one record, read at site creation. Default 24.
+    "recent_hours": 3,      // the recent reports, read at planning. Default 3.
+    "radius_km": 2,         // near: the reach around the dive area. Default 2.
+    "recent_days": 14,      // recent and feed: the days of reports shown. Default 14.
+    "stale_days": 7,        // a report older than this is marked stale. Default 7.
+    // recent --file finds the site's record in each source: by pin, the record named like the site within
+    // match_m of the dive area, or a pin alone within match_unnamed_m; by name, a partial name's pin within
+    // match_m and an exact name's within radius_km, over at most match_candidates sites.
+    "match_m": 300,         // Default 300.
+    "match_unnamed_m": 100, // Default 100.
+    "match_candidates": 8,  // Default 8.
 
-  "diveatlas": {
-    // hours the Dive Atlas site index is kept before it is built again. Default 1.
-    "cache_hours": 1
+    "diversatlas": {
+      // Required: the Divers Atlas API key. The source stops without it, and a 401 means it is no longer valid.
+      "api_key": "<required>"
+    }
   }
 }
