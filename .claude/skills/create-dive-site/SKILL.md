@@ -1,6 +1,6 @@
 ---
 name: create-dive-site
-description: This skill should be used when the user asks to create a new dive site file, write up a dive site, add a site to a region, document a new site, or substantially rewrite an existing site file in this scuba diving workspace. Covers opening a git worktree for the work, gathering the required inputs, loading that region's own conventions, verifying the coordinate against bathymetry, writing the site JSON, running research passes, working out the depth, current and wind sections by the region's site conventions, the bookkeeping a new site needs, a final independent audit of the site file's prose by a fresh agent, and committing and merging the work into main.
+description: This skill should be used when the user asks to create a new dive site file, write up a dive site, add a site to a region, document a new site, or substantially rewrite an existing site file in this scuba diving workspace. Covers opening a git worktree for the work, gathering the required inputs, loading that region's own conventions, verifying the coordinate against bathymetry, writing the site JSON, running research passes, working out the depth, current, wind and visibility sections by the region's site conventions, the bookkeeping a new site needs, a final independent audit of the site file's prose by a fresh agent, and committing and merging the work into main.
 ---
 
 # Create a dive site file
@@ -126,16 +126,26 @@ Run `shore_exposure.md`'s `extract --site` on the site JSON, with `--entry` at t
 - **Local knowledge.** Research can move a direction up a class (Fine to Short fetch, Mixed or Bad, Short fetch or Mixed to Bad), never down: funnelling along a narrows or valley lake, swell wrapping a point. Extract again with `--raise SECTOR=CLASS` for each, all in one call, and give the reason and its source in the bullet. A wind note the existing file carries from observation stays in its bullet even where the class doesn't move.
 - **The bullets follow the JSON.** The Bad, Short fetch and Mixed bullets name exactly the sectors in `wind.sectors`, each with its fetch range from `wind.fetch`, and the Fine bullet the rest.
 
-## 8. Write the file
+## 8. Visibility
 
-Write the figures from steps 5 to 7 and the research from step 4 into the template, following its section order, rows and formats. Beyond it:
+Run `satellite_viz.md`'s `extract --site` on the site JSON with the site's `--water-type` and `--runoff`, both chosen from the research for this site alone. It reads the dive area from the JSON's `lat`, `lon` and `tz`, and writes the JSON's `viz` section: the two types, the satellite pixels the site reads and the limits they were chosen by, and the site's daily history of water clarity off the site, which a plan ranks the recent days against. A failed download stops the site: report it and wait.
+
+- **Water type.** `clear-blue` for clear water over sand and reef, `green-coastal` for temperate coastal water, `lake` for a lake.
+- **Runoff.** `direct` where rain runs straight off dry land into the sea near the site (gullies, dry stream beds, streets); `river` where the research places a river mouth, a stream or a storm outfall at or near the site, or names a river plume or runoff layer there; `none` where no runoff reaches it.
+- **No satellite water.** A `lake` site, or one whose water is too narrow for enough pixels clear of the shore, gets a `viz` section whose `status` is `skipped` or `too_narrow`, and a plan reads that. Report it in chat; the site goes on.
+- **A site's own reach.** Where the site's nearest open water lies just past its water type's reach, extract again with `--radius-km`, recorded for every extract after, and report it in chat.
+- **The Visibility section.** Written from the research and the region file: the usual range in metres, what drives it and when it runs best and worst. The extract's history describes the open water a km or more off the site, so it never sets the site's range; where its months run clearly hazier or clearer than the rest, that is a season worth checking against the research.
+
+## 9. Write the file
+
+Write the figures from steps 5 to 8 and the research from step 4 into the template, following its section order, rows and formats. Beyond it:
 
 - **Type** is exactly Shore or Boat. Shore is anything reachable from land, however long the swim; Boat is only for no shore access at all. Swim distance, restrictions and guided-only rules go in Getting there.
 - **Skill level** is the diver's own call, made from the depth, current, entry and hazards the file describes; the file carries no rating of it. Prose may still note what a stretch of the site asks of a diver, as a hint.
 - **Air fills and dive shops** go in the region file. Facilities names only what is physically at the site.
 - **Every fact belongs**, whether from public data or repeated dives: coordinates, depths, current sets and speeds, current behaviour, entry, hazards, temperatures, life.
 
-## 9. Bookkeeping
+## 10. Bookkeeping
 
 - **Region row.** Under "Sites currently covered" in `<region>.md`: the site name linking to `sites/<slug>.md`, and one sentence the way a guidebook index reads: where it is, its terrain and structure, its landmarks, its notable life, anything unique. Hazards, current, slack and access stay in the site file.
 - **Map entry.** One object in `map/data.js`'s top-level `sites` array. `site` is the Coordinates row, never parking or entry; `type` is the Type row lowercased; `parking` and `entry` are their rows, `null` for a boat site.
@@ -153,11 +163,11 @@ Write the figures from steps 5 to 7 and the research from step 4 into the templa
   }
   ```
 
-- **Site JSON.** The file step 3 wrote, with the current extract from step 6 and the wind extract from step 7. Its `lat`, `lon` and `seabed_m` read exactly as the Coordinates row states them, its `seabed_datum` names the region's datum, its `wind.extract_point.entry` reads exactly as the Entry point coordinates row, `null` for a boat site, and its `wind.sectors` are the sectors the Wind bullets name.
+- **Site JSON.** The file step 3 wrote, with the current extract from step 6, the wind extract from step 7 and the satellite visibility extract from step 8. Its `lat`, `lon` and `seabed_m` read exactly as the Coordinates row states them, its `seabed_datum` names the region's datum, its `wind.extract_point.entry` reads exactly as the Entry point coordinates row, `null` for a boat site, and its `wind.sectors` are the sectors the Wind bullets name.
 
-Keep the row, the map entry and the site JSON current whenever the site's coordinates, seabed depth, name, type, parking or entry change. A changed coordinate or seabed takes `current.md`'s `extract --site` again, and a changed coordinate, entry or type takes `shore_exposure.md`'s, with `--entry` or `--boat` when the entry or type changed; its recorded raises carry over, and a class research moves is extracted again with `--raise` or `--calm-only`.
+Keep the row, the map entry and the site JSON current whenever the site's coordinates, seabed depth, name, type, parking or entry change. A changed coordinate or seabed takes `current.md`'s `extract --site` again, a changed coordinate takes `satellite_viz.md`'s, and a changed coordinate, entry or type takes `shore_exposure.md`'s, with `--entry` or `--boat` when the entry or type changed; its recorded raises carry over, and a class research moves is extracted again with `--raise` or `--calm-only`.
 
-## 10. Independent audit
+## 11. Independent audit
 
 Launch a fresh `general-purpose` agent with the Agent tool. Give it the site file, `CLAUDE.md` and this skill, to read in full at audit time. It audits the site file's prose as written, and only the site file: it runs no tool, fetches nothing, and leaves every other file alone. It reports each finding with file, line, rule broken, text as written, and a proposed fix, checking:
 
@@ -169,14 +179,14 @@ Launch a fresh `general-purpose` agent with the Agent tool. Give it the site fil
 
 Then work the findings. Fix style, structure and consistency directly. Hold each flagged claim against the step 4 research: keep it if supported, restate it conservatively if partly supported, remove it if not. Report a table of findings in chat, each with what changed or why it stayed. The site is done when every finding is resolved.
 
-## 11. Commit and merge
+## 12. Commit and merge
 
 - **Commit.** In the worktree, stage the four files by path, confirm `git status` shows nothing else changed, and commit as `<region>: <site name>`, adding "rebuilt" for a rewrite.
 - **Merge.** In the main checkout, on `main`: `git merge --no-edit site/<region>/<slug>`. Never push.
 - **Conflicts.** In the region table or `map/data.js`, where each side changed a different site, keep both in the file's order and check `map/data.js` still parses. Any other conflict stops the merge: show the user both sides and wait.
 - **Clean up.** `git worktree remove --force .claude/worktrees/<region>-<slug>` and `git branch -d site/<region>/<slug>`, then report the merge commit. First check `git -C <worktree> status --short --ignored` lists only step 0's symlinks; anything else stops the clean up and goes to the user. Other worktrees and `site/` branches are expected, since many sites are worked in parallel; remove only this run's own and leave every other one untouched, without listing or reporting them.
 
-## 12. Summary
+## 13. Summary
 
 Close the run with a short summary in chat, after the merge, as bold-led bullets with one or two lines each.
 

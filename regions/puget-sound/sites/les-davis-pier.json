@@ -750,35 +750,22 @@
     }
   },
   "viz": {
+    "water_type": "green-coastal",
+    "runoff": "river",
+    "overrides": {},
     "extract_point": {
       "lat": 47.284782,
       "lon": -122.483209,
-      "region": "puget-sound",
       "extracted": "2026-11-29T05:19:58Z",
       "min_shore_km": 1.0,
       "radius_km": 4.0,
-      "pixels": 12,
-      "min_pixels": 3,
-      "overrides": {}
+      "max_pixels": 12,
+      "datasets": [
+        "noaacwN20VIIRSkd490SectorUSDaily",
+        "noaacwN21VIIRSkd490SectorUSDaily"
+      ]
     },
-    "transparency": false,
-    "rain": {
-      "days": 3,
-      "note_mm": null,
-      "runoff_mm": null
-    },
-    "datasets": [
-      {
-        "name": "NOAA-20 VIIRS",
-        "server": "https://coastwatch.noaa.gov/erddap",
-        "id": "noaacwN20VIIRSkd490SectorUSDaily"
-      },
-      {
-        "name": "NOAA-21 VIIRS",
-        "server": "https://coastwatch.noaa.gov/erddap",
-        "id": "noaacwN21VIIRSkd490SectorUSDaily"
-      }
-    ],
+    "status": "ok",
     "pixels": [
       {
         "key": "47.29125,-122.47125",
@@ -998,7 +985,6 @@
       "2026-11-15": 0.431,
       "2026-11-16": 0.2875,
       "2026-11-17": 0.2495
-    },
-    "none": null
+    }
   }
 }

@@ -192,5 +192,18 @@
         "ESE"
       ]
     }
+  },
+  "viz": {
+    "water_type": "lake",
+    "runoff": "none",
+    "overrides": {},
+    "extract_point": {
+      "lat": 47.620165,
+      "lon": -122.278433,
+      "extracted": "2026-11-29T06:20:28Z"
+    },
+    "status": "skipped",
+    "pixels": [],
+    "history": {}
   }
 }
