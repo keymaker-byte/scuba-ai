@@ -22,6 +22,7 @@ A datum is named the same way in the tide tool, the depth tool and a site JSON's
 - **`CHS`.** CHS Chart Datum, the datum of Canadian charts and CHS's tide predictions: Lower Low Water, Large Tide on the Pacific coast, which sits 0.8 to 1.3 m below MLLW in the Salish Sea. The tide tool reads it at CHS stations alone.
 - **`LAKE`.** A lake's own surface. A lake has no tide, so the tide height above it is 0 by definition and no station is named; the header says the lake's level moves with the seasons.
 - **`NONE`.** No datum: a plain observed depth, in water whose tide is too small to normalize against, such as Bonaire's. The tide height is 0 by definition and no station is named.
+- **`MSL`.** Mean sea level, the surface of GEBCO's global grid, the depth tool's last source, which answers only far out past every finer survey. No site is written on it and no tide source predicts above it, so the tide tool names no station on it.
 - **The check.** Every station command takes `--file`, a site JSON, whose `seabed_datum` names the datum its depths are on, or `--datum K` with the same names. A station on another datum stops the run, naming the stations to choose from; on `LAKE` or `NONE` a named station stops the run, and with none named every height is 0. `project` always takes one of the two, since its depth means nothing without its datum. `stations --datum K` lists only the stations on that datum.
 
 ## Sources

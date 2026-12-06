@@ -56,6 +56,9 @@ CHECK_MIN_DEPTH = 0.5   # m: check pixels at least this deep, where the depth to
 # tide, and none on NONE. Index 0 is no water.
 WATER_TIDES = [None, datums.MLLW, datums.CHS, datums.NONE]
 WATER_OF = {k: i for i, k in enumerate(WATER_TIDES) if k}
+# GEBCO's grid, on mean sea level, answers only past Bonaire's 1970s soundings, where the depth tool
+# adds no tide: its pixels are drawn as the sea with no tide, a 30 cm tide well inside a 460 m grid.
+WATER_OF[datums.MSL] = WATER_OF[datums.NONE]
 LAKE0 = len(WATER_TIDES)      # blue LAKE0 + k: the k-th lake of the table
 EMPTY = 255                   # a lake outline with no level: never drawn
 
@@ -70,6 +73,8 @@ SOURCE_ZOOM = {
     chain.LEGACY_SEAM.name: 13,   # the 100 m band past the finer surveys
     chain.SHORE.name: 16,         # the strip between the coastline and DCBD's first pixel, at DCBD's zoom
     nlhs_1970.NAME: 12,           # soundings hundreds of metres apart
+    chain.GEBCO_SEAM.name: 12,    # the 500 m band past the soundings' last track
+    chain.gebco.NAME: 12,         # 460 m cells, read bilinearly between their centres
 }
 LAKE_SOURCE = chain.Ncei.name    # lakes come from the NCEI DEM alone
 

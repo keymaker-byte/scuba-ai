@@ -229,7 +229,8 @@ def _land_rows(x0, y0, cols, rows, cell):
 
 def _enclosure():
     """(mask, x0, y0, cols, rows): one byte per ENCLOSE_CELL_M cell over BOX in UTM zone 19N,
-    1 where the cell lies inside the soundings' coverage. Worked out once, about 20 seconds, and kept in enclosed.bin beside the surveys, worked out again whenever a
+    1 where the cell lies inside the soundings' coverage, a patch or strip the covered cells ring,
+    2 where it is a covered cell of sea itself, estimate() answering all through it, 0 elsewhere. Worked out once, about 20 seconds, and kept in enclosed.bin beside the surveys, worked out again whenever a
     survey, the DCBD grid or the coastline changes."""
     global _enc
     if _enc is not None:
@@ -244,7 +245,7 @@ def _enclosure():
                         "dcbd": {k: dcbd.index().get(k) for k in ("fetched", "zip_size", "member")},
                         "coast": sum(len(v) for v in _coastline().values()),
                         "cell": cell, "narrow": NARROW_CELLS, "beside": BESIDE_M, "reach": REACH_M,
-                        "open": OPEN_DEG}, sort_keys=True).encode()
+                        "open": OPEN_DEG, "format": 2}, sort_keys=True).encode()
     path = os.path.join(DB, "enclosed.bin")
     if os.path.exists(path):
         with open(path, "rb") as f:
@@ -343,7 +344,8 @@ def _enclosure():
                 reached[q] = 1
                 stack.append(q)
     outside = spread(reached, NARROW_CELLS, lambda q: not covered[q])
-    enc = bytearray(1 if not (covered[p] or land[p]) and outside[p] == 255 else 0 for p in range(n))
+    enc = bytearray(1 if not (covered[p] or land[p]) and outside[p] == 255 else 2 if covered[p] and not land[p] else 0
+                    for p in range(n))
     with open(path + ".part", "wb") as f:
         f.write(stamp + b"\n" + bytes(enc))
     os.replace(path + ".part", path)
@@ -485,6 +487,30 @@ def enclosed(x, y):
     enc, x0, y0, cols, rows = _enclosure()
     i, j = int((x - x0) // ENCLOSE_CELL_M), int((y - y0) // ENCLOSE_CELL_M)
     return 0 <= i < cols and 0 <= j < rows and enc[j * cols + i] == 1
+
+
+def edge(x, y, limit_m):
+    """(distance, x, y) of the centre of the nearest cell of the coverage grid within limit_m of UTM
+    (x, y) where the soundings answer, a covered cell or one inside the coverage, or None: where the
+    soundings end, for the seam to the coarser grid past them."""
+    enc, x0, y0, cols, rows = _enclosure()
+    cell = ENCLOSE_CELL_M
+    ci, cj = int((x - x0) // cell), int((y - y0) // cell)
+    k = int(limit_m // cell) + 1
+    best = None
+    for ring in range(k + 1):
+        if best and (ring - 1) * cell > best[0]:
+            break
+        for i in range(ci - ring, ci + ring + 1):
+            for j in range(cj - ring, cj + ring + 1):
+                if max(abs(i - ci), abs(j - cj)) != ring or not (0 <= i < cols and 0 <= j < rows):
+                    continue
+                if enc[j * cols + i]:
+                    cx, cy = x0 + (i + 0.5) * cell, y0 + (j + 0.5) * cell
+                    d = math.hypot(cx - x, cy - y)
+                    if d <= limit_m and (best is None or d < best[0]):
+                        best = (d, cx, cy)
+    return best
 
 
 def _around(x, y, reach_m=REACH_M):

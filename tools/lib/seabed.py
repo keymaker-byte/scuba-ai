@@ -44,18 +44,22 @@ class GscWestCoast:
 class BonaireSurveys:
     """Bonaire's and Klein Bonaire's surveys, read through the depth tool's own chain in
     `lib/depth.py`: the DCBD 2 m grid from the shore to about 20 m, the Navy's 2019 20 m grid on
-    the leeward wall and slope, the Navy's 1970 to 1972 soundings beyond them, and the seams that
-    join each to the next. Each is downloaded, or ordered by hand, as the depth tool says. A plain
+    the leeward wall and slope, the Navy's 1970 to 1972 soundings beyond them, GEBCO's global grid
+    past their last track, and the seams that join each to the next. Each is downloaded, or ordered by hand, as the depth tool says. A plain
     observed depth, so the seabed here is the one the depth tool and the map's depth layer read."""
     name = "Bonaire surveys"
     datum = "none (a plain observed depth)"
 
     def __init__(self):
         from lib import depth
-        self.chain = [depth.Dcbd(), depth.DCBD_NAVY, depth.Nlhs(), depth.LEGACY_SEAM, depth.Nlhs1970()]
+        self.chain = [depth.Dcbd(), depth.DCBD_NAVY, depth.Nlhs(), depth.LEGACY_SEAM, depth.Nlhs1970(),
+                      depth.GEBCO_SEAM, depth.Gebco()]
+        self.box = depth.nlhs_1970.in_box
         self.names = {id(s): s.name for s in self.chain}
 
     def elevation(self, lat, lon):
+        if not self.box(lat, lon):
+            return None
         for s in self.chain:
             if not s.covers(lat, lon):
                 continue

@@ -11,12 +11,15 @@ writes a depth or a tide height carries one of these names with it.
          below MLLW in the Salish Sea.
   LAKE   A lake's own surface. A lake has no tide; its level moves with the seasons.
   NONE   No datum: a plain observed depth, in water whose tide is too small to normalize against.
+  MSL    Mean sea level: the surface of GEBCO's global grid, the depth tool's last source, which
+         answers only far out where no finer survey reaches, a rough depth beyond diving limits.
+         No site is written on it, and no tide source predicts above it.
 
 LAKE and NONE carry no tide, so the tide height above them is 0 by definition and the same
 arithmetic holds everywhere."""
 import sys
 
-MLLW, CHS, LAKE, NONE = "MLLW", "CHS", "LAKE", "NONE"
+MLLW, CHS, LAKE, NONE, MSL = "MLLW", "CHS", "LAKE", "NONE", "MSL"
 
 MEANING = {
     MLLW: "Mean Lower Low Water, NOAA's tidal datum in US water",
@@ -24,6 +27,7 @@ MEANING = {
          "(Lower Low Water, Large Tide on the Pacific coast)",
     LAKE: "the lake's own surface, with no tide",
     NONE: "no datum: a plain observed depth, in water with too little tide to normalize against",
+    MSL: "mean sea level, the surface of GEBCO's global grid, read only where no finer survey reaches",
 }
 
 NO_TIDE = (LAKE, NONE)

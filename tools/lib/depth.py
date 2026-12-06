@@ -11,7 +11,7 @@ A new bathymetry joins by adding a class with `name`, `coverage`, `covers`, `ans
 `verify` and `selftest` to SOURCES, and a section for it under Sources in tools/depth.md."""
 import math
 
-from lib import chs_tides, datums, dcbd, gsc, ncei, nlhs, nlhs_1970, vdatum
+from lib import chs_tides, datums, dcbd, gebco, gsc, ncei, nlhs, nlhs_1970, vdatum
 
 
 class Refused(Exception):
@@ -357,6 +357,77 @@ DCBD_NAVY = _DcbdNavySeam()
 LEGACY_SEAM = _LegacySeam()
 
 
+# --- Past the 1970s soundings: GEBCO's global grid ---------------------------------------------
+#
+# The soundings' tracks fan out north and east of the island and end one by one, and the
+# north-east was never surveyed. Past the last track GEBCO's global grid answers, on mean sea
+# level, joined to the soundings by a seam over the first GEBCO_BAND_M past their edge, so the
+# depth runs on from the soundings to the grid with no step. Bonaire's tide of about 30 cm sits
+# well inside a 460 m grid's precision, so the band is read as the plain observed depth it fades from.
+
+GEBCO_BAND_M = 500.0   # about a GEBCO cell
+
+
+def _gebco_domain(lat, lon):
+    """Where GEBCO answers around Bonaire: where the 1970s soundings would answer (_legacy_domain),
+    past their last track, where they give no depth. Outside the soundings' extent it answers
+    wherever it holds water."""
+    if not nlhs_1970.in_box(lat, lon):
+        return True
+    if not _legacy_domain(lat, lon):
+        return False
+    return nlhs_1970.depth(*dcbd.utm(lat, lon)) is None
+
+
+def _bonaire_gebco_domain(lat, lon):
+    return nlhs_1970.in_box(lat, lon) and _gebco_domain(lat, lon)
+
+
+def _soundings_edge(x, y, limit_m):
+    """(distance, x, y, depth) of the nearest point within limit_m where the soundings answer, the
+    centre of a cell of their coverage, its depth the one the Bonaire surveys answer there: the seam
+    to the finer surveys' where it covers the point."""
+    e = nlhs_1970.edge(x, y, limit_m)
+    if not e:
+        return None
+    d, ex, ey = e
+    lat, lon = dcbd.from_utm(ex, ey)
+    z = LEGACY_SEAM.depth_at(lat, lon) if LEGACY_SEAM.covers(lat, lon) else nlhs_1970.depth(ex, ey)
+    return None if z is None else (d, ex, ey, z)
+
+
+def _gebco_depth(x, y):
+    """GEBCO's depth below mean sea level at UTM (x, y), or None at or above the surface."""
+    z = gebco.elevation(*dcbd.from_utm(x, y))[0]
+    return None if z is None or z >= 0 else -z
+
+
+class _GebcoSeam(Seam):
+    def __init__(self):
+        super().__init__(
+            "Navy 1970s to GEBCO seam", f"the first {GEBCO_BAND_M:.0f} m past the last track of the Navy's 1970s "
+            "soundings around Bonaire, where GEBCO's global grid answers", GEBCO_BAND_M, [_soundings_edge],
+            _bonaire_gebco_domain, _gebco_depth, "GEBCO global grid",
+            lambda: "; both are rough, a depth beyond diving limits", 50.0, 15.0)
+
+    def _samples(self):
+        """Points every 250 m over the soundings' extent, off their tracks."""
+        s, w, n, e = nlhs_1970.BOX
+        x0, y0 = dcbd.utm(s, w)
+        x1, y1 = dcbd.utm(n, e)
+        y = y0
+        while y < y1:
+            x = x0
+            while x < x1:
+                if nlhs_1970.edge(x, y, GEBCO_BAND_M) and not nlhs_1970.edge(x, y, nlhs_1970.ENCLOSE_CELL_M):
+                    yield x, y
+                x += 250.0
+            y += 250.0
+
+
+GEBCO_SEAM = _GebcoSeam()
+
+
 # --- Bonaire's shore strip ---------------------------------------------------------------------
 #
 # DCBD's grid starts a few metres off the waterline, and between its first pixel and the coastline
@@ -495,6 +566,35 @@ class Nlhs1970:
     def selftest(self):
         print(f"{self.name}: each sounding read back, and left out and answered by its neighbours")
         return nlhs_1970.selftest()
+
+
+class Gebco:
+    """GEBCO's global grid, 15 arc-seconds, about 460 m: `lib/gebco.py`'s cells of one degree, each
+    cut out by GEBCO's download service the first time a point inside it is asked for. Depths below
+    mean sea level, on MSL. The last source: it answers where no finer survey reaches, past the
+    1970s soundings around Bonaire, and wherever no other source covers a point at sea."""
+    name = gebco.NAME
+    coverage = "every ocean, at 15 arc-seconds, from GEBCO's global grid"
+
+    def covers(self, lat, lon):
+        return _gebco_domain(lat, lon)
+
+    def answer(self, lat, lon):
+        a = gebco.answer(lat, lon)
+        r = a.pop("dem")
+        key = datums.MSL if a["water"] == "sea" else None
+        return {**a, "key": key, "source": f"{self.name}, {r['source']} (~{r['res_m']:.0f} m), "
+                                           f"{gebco.credit(gebco.grid())}", "reading": r}
+
+    def fetch(self, boxes, workers):
+        return gebco.fetch(boxes, workers)
+
+    def verify(self, lat, lon, a):
+        return gebco.verify(lat, lon, a["reading"])
+
+    def selftest(self):
+        print(f"{self.name}: every cell here read back at its grid cells' centres, and its TID codes")
+        return gebco.selftest()
 
 
 # --- NCEI to the GSC DEM: the seam where NCEI's data ends --------------------------------------
@@ -656,7 +756,8 @@ class NceiGscSeam:
 
 NCEI_GSC = NceiGscSeam()
 
-SOURCES = (Dcbd, lambda: DCBD_NAVY, Nlhs, lambda: SHORE, lambda: LEGACY_SEAM, Nlhs1970, Ncei, lambda: NCEI_GSC, Gsc)
+SOURCES = (Dcbd, lambda: DCBD_NAVY, Nlhs, lambda: SHORE, lambda: LEGACY_SEAM, Nlhs1970, lambda: GEBCO_SEAM,
+           Ncei, lambda: NCEI_GSC, Gsc, Gebco)
 
 
 def sources():
