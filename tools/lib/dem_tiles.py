@@ -108,12 +108,14 @@ class Tile:
 
     def _block(self, i):
         if i not in self._blocks:
-            self.f.seek(self.offs[i])
-            data = self.f.read(self.counts[i])
+            # a positional read: worker processes forked with the file open share its offset, so a
+            # seek and a read could interleave with another worker's
+            data = os.pread(self.f.fileno(), self.counts[i], self.offs[i])
             try:
                 self._blocks[i] = data if self.comp == 1 else _lzw(data) if self.comp == 5 else zlib.decompress(data)
-            except zlib.error as e:
-                self._bad(f"a block does not decompress ({e})")
+            except (zlib.error, IndexError) as e:
+                self._bad(f"block {i} of {len(self.offs)} (at byte {self.offs[i]}, {self.counts[i]} bytes) "
+                          f"does not decompress ({type(e).__name__}: {e})")
         return self._blocks[i]
 
     FLOAT_BLOCKS = 256   # decoded blocks kept per tile by floats()
