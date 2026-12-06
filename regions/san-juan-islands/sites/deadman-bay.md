@@ -5,7 +5,7 @@ Shore dive in a small pebble cove on the west side of San Juan Island, just sout
 | | |
 |---|---|
 | **Location** | San Juan Island, WA, about 13 km by road west of Friday Harbor, on the east shore of Haro Strait |
-| **Coordinates** | 48.512400, -123.147200 (seabed 7.5 m below MLLW), in the middle of the bay, 81 m inside its mouth |
+| **Coordinates** | 48.512400, -123.147200 (seabed 7.6 m below MLLW), in the middle of the bay, 81 m inside its mouth |
 | **Parking coordinates** | 48.513815, -123.144599, a pullout on Westside Road above the bay |
 | **Entry point coordinates** | 48.513147, -123.145216, the pebble beach at the head of the bay |
 | **Type** | Shore |
@@ -20,7 +20,7 @@ Shore dive in a small pebble cove on the west side of San Juan Island, just sout
 
 ## Navigation and landmarks
 
-* **The inner bay.** A shallow cove opening south-southwest, its floor silty sand and eelgrass. From the beach the bottom slopes gently to about 3 m below MLLW, then falls to 7.5 m at the dive coordinate and 19 m across the mouth.
+* **The inner bay.** A shallow cove opening south-southwest, its floor silty sand and eelgrass. From the beach the bottom slopes gently to about 3 m below MLLW, then falls to 7.6 m at the dive coordinate and 19 m across the mouth.
 * **East side (left, looking out).** A long rocky shoreline rises vertically above the water and runs south. Below it a rock ledge rounds outward to the south-southwest for about 370 m, with rock formations, ledges and boulders stepping down past its base, about 11 m below MLLW 111 m southeast of the dive coordinate and 15 m at 187 m south-southeast. Thick kelp grows along it in summer and fall.
 * **West side (right, looking out).** A low rock formation juts into the bay at the west end of the beach. Past it the rocky shoreline extends outward for about 370 m, rounding to the west-southwest, a series of submerged rock formations and walls covered in sea urchins. The slope here is the steepest at the site: about 7 m below MLLW off the rock formation, 21 m at 147 m west of the dive coordinate, and past 30 m farther out.
 * **Boulder field.** Beyond the kelp and eelgrass along the shores, the bottom opens onto a field of large boulders crowded with urchins.
@@ -35,7 +35,7 @@ Shore dive in a small pebble cove on the west side of San Juan Island, just sout
 |---|---|---|---|
 | Inner bay, about 105 m west-southwest of the entry | 2.6 m | 1.5 m | 5.3 m |
 | West side, below the rock formation, 86 m west-northwest of the dive coordinate | 7.2 m | 6.1 m | 9.9 m |
-| Dive coordinate, mid-bay | 7.5 m | 6.4 m | 10.2 m |
+| Dive coordinate, mid-bay | 7.6 m | 6.5 m | 10.3 m |
 | Below the east wall, 111 m southeast of the dive coordinate | 11.2 m | 10.1 m | 13.9 m |
 | East side ledge, 187 m south-southeast of the dive coordinate | 15.1 m | 14.0 m | 17.8 m |
 | Bay mouth, 81 m south-southwest of the dive coordinate | 19.0 m | 17.9 m | 21.7 m |

@@ -5,7 +5,7 @@ Shore dive from the north beach of San Juan County Park, on the west side of San
 | | |
 |---|---|
 | **Location** | San Juan Island, WA, about 16 km by road west of Friday Harbor, on the east shore of Haro Strait |
-| **Coordinates** | 48.543504, -123.163626 (seabed 8.5 m below MLLW), in the channel about 65 m east of Low Island |
+| **Coordinates** | 48.543504, -123.163626 (seabed 8.1 m below MLLW), in the channel about 65 m east of Low Island |
 | **Parking coordinates** | 48.542818, -123.160450, on the bluff above the north beach |
 | **Entry point coordinates** | 48.543312, -123.160719, the foot-only beach at the bottom of the staircase in North Bay |
 | **Type** | Shore |
@@ -21,7 +21,7 @@ Shore dive from the north beach of San Juan County Park, on the west side of San
 ## Navigation and landmarks
 
 * **North Bay.** The cove at the entry is flat and sandy, about 8 m below MLLW where it opens onto the channel.
-* **The channel.** A sand and cobble bottom between the beach and the island, about 8 m below MLLW off the bay and about 13 m at its deepest, some 145 m off the beach. The dive coordinate sits on its west side, 8.5 m below MLLW, about 65 m east of the island.
+* **The channel.** A sand and cobble bottom between the beach and the island, about 8 m below MLLW off the bay and about 13 m at its deepest, some 145 m off the beach. The dive coordinate sits on its west side, 8.1 m below MLLW, about 65 m east of the island.
 * **Low Island.** A bare, low rock ringed by a kelp bed and a series of rock steps. Its south end is the shallow side, about 7 m below MLLW some 70 m south of the island, falling to about 14 m beyond.
 * **North-northwest slope.** From the island's north end a rocky bottom slopes away to the north-northwest, about 12 m below MLLW some 90 m out.
 * **The wall.** About 135 m north-northwest of the island, at about 24 m below MLLW, the slope breaks into a near-vertical wall that drops to about 34 m at 175 m out. The bottom keeps falling past 40 m beyond it. The water below about 18 m often runs clearer than the shallows.
@@ -34,7 +34,7 @@ Shore dive from the north beach of San Juan County Park, on the west side of San
 | Feature | Below MLLW | At a -1.11 m low | At a +2.77 m high |
 |---|---|---|---|
 | Mouth of North Bay | 8.3 m | 7.2 m | 11.1 m |
-| Dive coordinate, 65 m east of the island | 8.5 m | 7.4 m | 11.3 m |
+| Dive coordinate, 65 m east of the island | 8.1 m | 7.0 m | 10.9 m |
 | Deepest part of the channel | 13.1 m | 12.0 m | 15.9 m |
 | Off the south end, 70 m south of the island | 7.3 m | 6.2 m | 10.1 m |
 | North-northwest slope, 90 m from the island | 11.6 m | 10.5 m | 14.4 m |

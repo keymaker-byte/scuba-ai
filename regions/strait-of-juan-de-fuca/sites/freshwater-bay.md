@@ -5,11 +5,11 @@ Freshwater Bay opens north onto the Strait of Juan de Fuca between Angeles Point
 | | |
 |---|---|
 | **Location** | Port Angeles, WA. South shore of the Strait of Juan de Fuca, Freshwater Bay County Park |
-| **Coordinates** | 48.15111, -123.63571 (seabed about 17.6 m below MLLW), the base of the outer, strait facing wall of Bachelor Rock, about 0.7 km from the entry across the bay |
+| **Coordinates** | 48.15111, -123.63571 (seabed about 17.4 m below MLLW), the base of the outer, strait facing wall of Bachelor Rock, about 0.7 km from the entry across the bay |
 | **Parking coordinates** | 48.146296, -123.641655, the free day-use lot |
 | **Entry point coordinates** | 48.146525, -123.641596, the county park boat ramp |
 | **Type** | Shore |
-| **Depth range** | 0 to about 17.6 m below MLLW: a shallow, partly drying sand and eelgrass crossing giving way to a rocky reef and Bachelor Rock's wall |
+| **Depth range** | 0 to about 17.4 m below MLLW: a shallow, partly drying sand and eelgrass crossing giving way to a rocky reef and Bachelor Rock's wall |
 
 ## Getting there
 
@@ -23,7 +23,7 @@ Freshwater Bay opens north onto the Strait of Juan de Fuca between Angeles Point
 * **The crossing.** From the ramp, swim or paddle northeast across the bay's shallow sand and eelgrass flat, which gradually deepens to about 5.4 m below MLLW before shoaling back up over the reef.
 * **The reef.** A shallow rocky reef, its bay side kelp covered and reading about 4 to 5 m below MLLW, runs from the shore near Observatory Point out to Bachelor Rock. Follow its lee, inside face through the kelp rather than crossing over the top of it.
 * **Bachelor Rock.** The destination, a single rock at the bay's western mouth, marking the eastern end of Observatory Point Reef. Rocky structure and kelp surround its base.
-* **The outer wall.** Just past the reef, the bottom drops sharply, from about 11.5 m below MLLW at the edge to about 17.6 m below MLLW at the base of the rock's exposed, strait facing side.
+* **The outer wall.** Just past the reef, the bottom drops sharply, from about 11.5 m below MLLW at the edge to about 17.4 m below MLLW at the base of the rock's exposed, strait facing side.
 * **West of the rock.** Observatory Point Reef continues along the rugged bluffs toward Striped Peak, a boat dive in its own right, not part of this shore crossing.
 * **West shore.** Private property beyond the park boundary; stay off the beach there.
 
@@ -37,7 +37,7 @@ Freshwater Bay opens north onto the Strait of Juan de Fuca between Angeles Point
 | Crossing, deepest point | 5.4 m | 4.4 m | 7.8 m |
 | Reef top, bay side | 4.5 m | 3.5 m | 6.9 m |
 | Reef edge | 11.5 m | 10.5 m | 13.9 m |
-| Bachelor Rock's outer wall | 17.6 m | 16.6 m | 20.0 m |
+| Bachelor Rock's outer wall | 17.4 m | 16.4 m | 19.8 m |
 
 ## Current
 

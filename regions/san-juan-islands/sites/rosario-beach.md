@@ -5,7 +5,7 @@ Rosario Beach is a pebble and sand beach in Deception Pass State Park, at the so
 | | |
 |---|---|
 | **Location** | Deception Pass State Park, Fidalgo Island, WA. Rosario Bay, on Rosario Strait, just north of Deception Pass |
-| **Coordinates** | 48.41745, -122.66680 (seabed about 10 m below MLLW), about 230 m west of the entry |
+| **Coordinates** | 48.41745, -122.66680 (seabed about 10.4 m below MLLW), about 230 m west of the entry |
 | **Parking coordinates** | 48.418300, -122.662734, the Rosario Beach picnic area |
 | **Entry point coordinates** | 48.417563, -122.663700, the south end of Rosario Beach |
 | **Type** | Shore |

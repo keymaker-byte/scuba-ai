@@ -5,7 +5,7 @@ Rock wall along the west side of Frost Island, reached from the tip of Spencer S
 | | |
 |---|---|
 | **Location** | Spencer Spit State Park, Lopez Island, WA. The channel between Spencer Spit and Frost Island at the north end of Lopez Sound |
-| **Coordinates** | 48.53904, -122.84967 (seabed 17.2 m below MLLW), at the foot of the Frost Island wall north of the spit |
+| **Coordinates** | 48.53904, -122.84967 (seabed 18.5 m below MLLW), at the foot of the Frost Island wall north of the spit |
 | **Parking coordinates** | 48.535963, -122.859324, the parking area at the base of the spit |
 | **Entry point coordinates** | 48.536531, -122.851814, the sandy point at the very tip of the spit |
 | **Type** | Shore |
@@ -22,7 +22,7 @@ Rock wall along the west side of Frost Island, reached from the tip of Spencer S
 
 * **The channel.** From the point, descend and follow the sandy bottom down the slope and across the channel toward Frost Island, about 210 m east-northeast to the base of the rock. The channel floor runs about 23 m below MLLW at its deepest on this crossing. Crossing on the bottom keeps the swim clear of the boats that run through the channel overhead.
 * **The far side.** The bottom rises as a sandy slope on the Frost Island side, and dark shapes appear ahead as the slope reaches the rock base of the island.
-* **The wall.** Rock ledges and short walls run in both directions along the base of Frost Island. The stretch north of the spit carries less sediment and more life. The dive coordinate sits at the foot of this wall about 150 m north of the crossing, 17.2 m below MLLW, and the foot of the wall runs 20 to 23 m below MLLW for 100 to 150 m further north.
+* **The wall.** Rock ledges and short walls run in both directions along the base of Frost Island. The stretch north of the spit carries less sediment and more life. The dive coordinate sits at the foot of this wall about 150 m north of the crossing, 18.5 m below MLLW, and the foot of the wall runs 20 to 23 m below MLLW for 100 to 150 m further north.
 * **The return.** Turn back south along the wall to the crossing, then recross the channel on the bottom to the point. On the slack before ebb, the building ebb sets southeast and carries the return; on the slack before flood, the building flood sets northwest, away from the crossing, so turn early.
 
 ## Depth
@@ -34,7 +34,7 @@ Rock wall along the west side of Frost Island, reached from the tip of Spencer S
 |---|---|---|---|
 | Channel floor on the crossing | 23.3 m | 22.1 m | 26.1 m |
 | Foot of the wall across from the point | 19.6 m | 18.4 m | 22.4 m |
-| Dive coordinate, wall north of the spit | 17.2 m | 16.0 m | 20.0 m |
+| Dive coordinate, wall north of the spit | 18.5 m | 17.3 m | 21.3 m |
 | Foot of the wall, 100 to 150 m further north | 20 to 23 m | 19 to 22 m | 23 to 26 m |
 
 ## Current

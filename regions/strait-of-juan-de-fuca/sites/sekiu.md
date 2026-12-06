@@ -5,7 +5,7 @@ Sekiu Jetty is a shore dive in the town of Sekiu, on the western reach of the St
 | | |
 |---|---|
 | **Location** | Sekiu, Clallam County, WA. South shore of the Strait of Juan de Fuca, at Clallam Bay |
-| **Coordinates** | 48.26852, -124.29716 (seabed about 13.5 m below MLLW), the rocky, kelp covered ground northwest of the jetty |
+| **Coordinates** | 48.26852, -124.29716 (seabed about 13.7 m below MLLW), the rocky, kelp covered ground northwest of the jetty |
 | **Parking coordinates** | 48.266619, -124.299257, the Sekiu boat launch |
 | **Entry point coordinates** | 48.266559, -124.298775, the beach below the parking area |
 | **Type** | Shore |

@@ -5,7 +5,7 @@ Shore dive on the north side of Burrows Pass, between Fidalgo Head and Burrows I
 | | |
 |---|---|
 | **Location** | Anacortes, WA. Burrows Pass, at its west end where it opens into Rosario Strait |
-| **Coordinates** | 48.49042, -122.69148 (seabed about 20 m below MLLW), mid pass |
+| **Coordinates** | 48.49042, -122.69148 (seabed about 20.2 m below MLLW), mid pass |
 | **Parking coordinates** | 48.492507, -122.687545, on the street by Skyline Marina |
 | **Entry point coordinates** | 48.492318, -122.687631, the beach at the end of Cabana Way |
 | **Type** | Shore |

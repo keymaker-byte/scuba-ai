@@ -5,7 +5,7 @@ Shore dive below the Lime Kiln lighthouse in Lime Kiln Point State Park, on the 
 | | |
 |---|---|
 | **Location** | San Juan Island, WA, about 15 km by road west of Friday Harbor, on the east shore of Haro Strait |
-| **Coordinates** | 48.515457, -123.153100 (seabed 8.9 m below MLLW), the top of the wall at the outer edge of the kelp, 79 m west of the entry |
+| **Coordinates** | 48.515457, -123.153100 (seabed 10.3 m below MLLW), the top of the wall at the outer edge of the kelp, 79 m west of the entry |
 | **Parking coordinates** | 48.515222, -123.150188, the park's lower lot, beside the interpretive center |
 | **Entry point coordinates** | 48.515599, -123.152044, the rocky cleft immediately south of the lighthouse |
 | **Type** | Shore |
@@ -33,7 +33,7 @@ Shore dive below the Lime Kiln lighthouse in Lime Kiln Point State Park, on the 
 
 | Feature | Below MLLW | At a -1.11 m low | At a +2.70 m high |
 |---|---|---|---|
-| Dive coordinate, top of the wall at the kelp edge | 8.9 m | 7.8 m | 11.6 m |
+| Dive coordinate, top of the wall at the kelp edge | 10.3 m | 9.2 m | 13.0 m |
 | Wall, 15 m west of the dive coordinate | 19.1 m | 18.0 m | 21.8 m |
 | Wall, 37 m west of the dive coordinate | 31.8 m | 30.7 m | 34.5 m |
 | Wall, 66 m west of the dive coordinate | 38.0 m | 36.9 m | 40.7 m |

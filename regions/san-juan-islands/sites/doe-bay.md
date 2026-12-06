@@ -5,7 +5,7 @@ Shore dive from the beach of Doe Bay Resort and Retreat on the southeast shore o
 | | |
 |---|---|
 | **Location** | Doe Bay, near Olga, WA. Southeast shore of Orcas Island, at the north end of Rosario Strait |
-| **Coordinates** | 48.6388, -122.7800 (seabed 14.8 m below MLLW), at the foot of the southeast shore's rock |
+| **Coordinates** | 48.6388, -122.7800 (seabed 14.4 m below MLLW), at the foot of the southeast shore's rock |
 | **Parking coordinates** | 48.641849, -122.781417, resort parking above the beach, about 120 m north of the entry |
 | **Entry point coordinates** | 48.640743, -122.781540, the narrow sand and cobble beach at the head of the bay |
 | **Type** | Shore |
@@ -38,7 +38,7 @@ Shore dive from the beach of Doe Bay Resort and Retreat on the southeast shore o
 | Silty bottom, 80 m off the beach | 3.5 m | 2.3 m | 6.4 m |
 | Southwest shelf, 250 m south of the entry | 6.8 m | 5.6 m | 9.7 m |
 | Base of the ledge and wall | 8.0 m | 6.8 m | 10.9 m |
-| Foot of the rock, dive coordinate | 14.8 m | 13.6 m | 17.7 m |
+| Foot of the rock, dive coordinate | 14.4 m | 13.2 m | 17.3 m |
 | Open slope, 80 m east-southeast of the dive coordinate | 20.0 m | 18.8 m | 22.9 m |
 | Open slope, 180 m southeast of the dive coordinate | 30.4 m | 29.2 m | 33.3 m |
 

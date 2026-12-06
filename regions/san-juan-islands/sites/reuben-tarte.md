@@ -5,7 +5,7 @@ Shore dive at Reuben Tarte County Park, also known as Reuben Tarte Picnic Area, 
 | | |
 |---|---|
 | **Location** | Near Friday Harbor, WA. Northeast corner of San Juan Island, at the north end of San Juan Channel where it meets Spieden and President channels |
-| **Coordinates** | 48.613754, -123.098057 (seabed 7.9 m below MLLW), just off the mouth of the cove |
+| **Coordinates** | 48.613754, -123.098057 (seabed 7.6 m below MLLW), just off the mouth of the cove |
 | **Parking coordinates** | 48.611957, -123.100750, the gravel upper lot off San Juan Drive |
 | **Entry point coordinates** | 48.612587, -123.098132, the pebble beach at the foot of the access road, inside the cove |
 | **Type** | Shore |
@@ -21,7 +21,7 @@ Shore dive at Reuben Tarte County Park, also known as Reuben Tarte Picnic Area, 
 ## Navigation and landmarks
 
 * **The cove.** A narrow bay opening north-northeast between the western shore and the knoll, with a silty sand bottom about 3 m below MLLW just inside the mouth. Two distinct dives leave from its beach.
-* **Western cliff.** A rock ledge runs out along the west side of the cove to 7.9 m below MLLW just off the mouth. Swim to the cliff, submerge, and continue past its base to the boulders and ledges below, where the bottom reaches about 16 m below MLLW some 50 m north of the dive coordinate.
+* **Western cliff.** A rock ledge runs out along the west side of the cove to 7.6 m below MLLW just off the mouth. Swim to the cliff, submerge, and continue past its base to the boulders and ledges below, where the bottom reaches about 16 m below MLLW some 50 m north of the dive coordinate.
 * **Northwest along the shore.** From the boulders, the left turn follows the rocky shoreline north and northwest along a wall cut with small canyons. Further along, the rock gives way to a quiet, soft silty slope.
 * **Mouth of the cove.** The right turn crosses large rocks over the mouth in an arc back toward the knoll, past a dark boulder shaped like a resting lion on the silty sand beneath the knoll's northwest tip.
 * **The knoll.** The rocky headland on the right as you look out from the beach, joined to shore behind the beach. A short swim out to it reaches a wall with cascading boulders below.
@@ -35,7 +35,7 @@ Shore dive at Reuben Tarte County Park, also known as Reuben Tarte Picnic Area, 
 
 | Feature | Below MLLW | At a -1.21 m low | At a +2.74 m high |
 |---|---|---|---|
-| Off the cove mouth, dive coordinate | 7.9 m | 6.7 m | 10.6 m |
+| Off the cove mouth, dive coordinate | 7.6 m | 6.4 m | 10.3 m |
 | Off the knoll's east side | 11.8 m | 10.6 m | 14.5 m |
 | Boulders, 50 m north of the dive coordinate | 16.1 m | 14.9 m | 18.8 m |
 | Open slope, 150 m northeast of the dive coordinate | 32.8 m | 31.6 m | 35.5 m |

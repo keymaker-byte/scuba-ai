@@ -5,7 +5,7 @@ Small rock formation in the cove on the Orcas Island side of Obstruction Pass, r
 | | |
 |---|---|
 | **Location** | Near Olga, Orcas Island, WA. The cove on the north side of Obstruction Pass, between Obstruction Island and the southeast tip of Orcas Island |
-| **Coordinates** | 48.604216, -122.812144 (seabed 14.5 m below MLLW), off the west side of the rock |
+| **Coordinates** | 48.604216, -122.812144 (seabed 14.6 m below MLLW), off the west side of the rock |
 | **Parking coordinates** | 48.606394, -122.816768, the small public lot beside the county pier and the marina |
 | **Entry point coordinates** | 48.606007, -122.816522, the beach between the county pier and the boat ramp |
 | **Type** | Shore |
@@ -21,7 +21,7 @@ Small rock formation in the cove on the Orcas Island side of Obstruction Pass, r
 ## Navigation and landmarks
 
 * **The swim out.** The rock is the obvious rock in the cove, east-southeast of the entry. On the flood, head straight out from the county pier through the inshore current running toward the pier, into the main channel flow, which carries the rest of the swim to the rock. On a small exchange a direct swim is possible, starting shortly before slack in the main channel. The water under the swim runs about 2 to 6 m below MLLW, and mooring buoys in the cove make rest stops.
-* **West side.** The dive coordinate sits about 50 m off the rock's west side, 14.5 m below MLLW. Descend here and circle the rock along its angular faces.
+* **West side.** The dive coordinate sits about 50 m off the rock's west side, 14.6 m below MLLW. Descend here and circle the rock along its angular faces.
 * **Outer side.** The south and west faces drop as a series of jagged ledges to the base of the rock, and a moderate slope continues to a shale, sand and mud bottom 19 m below MLLW, some 60 to 150 m south and southwest of the rock.
 * **Inside channel.** A narrow, shallow channel runs through the rock formation on its inshore side, about 1 to 5 m below MLLW, its smooth rock sides covered in limpets and chitons.
 * **The return.** Move to the inshore side of the rock before starting back, where the inshore current carries the swim toward the county pier.
@@ -35,7 +35,7 @@ Small rock formation in the cove on the Orcas Island side of Obstruction Pass, r
 |---|---|---|---|
 | Inside channel | 1 to 5 m | 0 to 4 m | 4 to 8 m |
 | Swim across the cove | 2 to 6 m | 1 to 5 m | 5 to 9 m |
-| West side, dive coordinate | 14.5 m | 13.4 m | 17.5 m |
+| West side, dive coordinate | 14.6 m | 13.5 m | 17.6 m |
 | Bottom past the ledges, south and southwest | 19.0 m | 17.9 m | 22.0 m |
 
 ## Current
