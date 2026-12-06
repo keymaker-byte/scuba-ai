@@ -3,7 +3,7 @@ its own tool whatever it needs that is not yet on this machine. Each source answ
 its own datum, or None where it holds nothing; `Seabed` asks them in order and names the one
 that answered. A new bathymetry joins by adding a class with `name`, `datum` and `elevation`
 to SOURCES."""
-from lib import gsc, ncei
+from lib import gebco, gsc, ncei
 from lib.dem_tiles import Tile
 
 
@@ -73,7 +73,25 @@ class BonaireSurveys:
         return None
 
 
-SOURCES = (NceiTiles, GscWestCoast, BonaireSurveys)
+class GebcoGrid:
+    """GEBCO's global grid, 15 arc-seconds, about 460 m: `lib/gebco.py`'s one-degree cells, each cut
+    out by GEBCO's download service the first time a point inside it is asked for. The last source,
+    as in the depth tool: the open ocean past every finer survey, such as the water off Vancouver
+    Island and Washington the NCEI and GSC DEMs leave out. Bonaire's surveys already end in it."""
+    name = gebco.NAME
+    datum = "mean sea level"
+
+    def __init__(self):
+        from lib import nlhs_1970
+        self.bonaire = nlhs_1970.in_box
+
+    def elevation(self, lat, lon):
+        if self.bonaire(lat, lon):
+            return None
+        return gebco.elevation(lat, lon)[0]
+
+
+SOURCES = (NceiTiles, GscWestCoast, BonaireSurveys, GebcoGrid)
 
 
 class Seabed:
