@@ -5,7 +5,7 @@ Octopus Hole is a rock wall in a marine conservation area on the west shore of H
 | | |
 |---|---|
 | **Location** | Between Hoodsport and Lilliwaup, Washington. Hood Canal, west shore |
-| **Coordinates** | 47.445874, -123.113249 (seabed about 16.8 m below MLLW), the north end of the shallow wall near its base, about 95 m from the entry on a bearing of 145° |
+| **Coordinates** | 47.445874, -123.113249 (seabed about 16.2 m below MLLW), the north end of the shallow wall near its base, about 95 m from the entry on a bearing of 145° |
 | **Parking coordinates** | 47.446563, -123.114322, a lay-by on the water side of Highway 101 |
 | **Entry point coordinates** | 47.446565, -123.113949, the foot of a short path and rock steps below the north end of the lay-by |
 | **Type** | Shore |
@@ -37,7 +37,7 @@ Octopus Hole is a rock wall in a marine conservation area on the west shore of H
 | Top of the shallow wall | 5 to 7 m | 3.6 to 5.6 m | 8.9 to 10.9 m |
 | Buoy anchor | 9 to 12 m | 7.6 to 10.6 m | 12.9 to 15.9 m |
 | Base of the shallow wall | 15 m | 13.6 m | 18.9 m |
-| Site coordinate | 16.8 m | 15.4 m | 20.7 m |
+| Site coordinate | 16.2 m | 14.8 m | 20.1 m |
 | Top of the deep wall | 21 m | 19.6 m | 24.9 m |
 | Sea whips below the deep wall | 25 m | 23.6 m | 28.9 m |
 

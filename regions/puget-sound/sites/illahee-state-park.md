@@ -5,11 +5,11 @@ Illahee State Park sits on the Kitsap Peninsula's east shore in Bremerton, on th
 | | |
 |---|---|
 | **Location** | Bremerton, Washington. East shore of the Kitsap Peninsula, on the Port Orchard reach across from Bainbridge Island |
-| **Coordinates** | 47.600492, -122.593673 (seabed 13.6 m below MLLW), about 170 m out past the pier and its pilings |
+| **Coordinates** | 47.600492, -122.593673 (seabed 13.4 m below MLLW), about 170 m out past the pier and its pilings |
 | **Parking coordinates** | 47.599929, -122.596200, the boat launch and pier day use area lot |
 | **Entry point coordinates** | 47.599640, -122.595569, the stairs beside the fishing pier |
 | **Type** | Shore |
-| **Depth range** | 0 to about 13.6 m below MLLW along the pier and the sand slope normally worked past the pilings; the same bottom keeps dropping beyond that, reaching roughly 25 to 30 m within another 100 to 200 m, well outside the area normally dived |
+| **Depth range** | 0 to about 13.4 m below MLLW along the pier and the sand slope normally worked past the pilings; the same bottom keeps dropping beyond that, reaching roughly 25 to 30 m within another 100 to 200 m, well outside the area normally dived |
 
 ## Getting there
 
@@ -21,7 +21,7 @@ Illahee State Park sits on the Kitsap Peninsula's east shore in Bremerton, on th
 ## Navigation and landmarks
 
 * **Entry and pilings.** From the stairs, cross to the pier's far side and follow the wharf pilings straight out. The dock overhangs the shallow first stretch, thick with the small life that collects on the underside of a floating structure.
-* **Past the pilings.** Beyond the pier, the sand bottom drops gradually, reaching the site's usual working depth, about 13.6 m, roughly 200 m out.
+* **Past the pilings.** Beyond the pier, the sand bottom drops gradually, reaching the site's usual working depth, about 13.4 m, roughly 200 m out.
 * **Depth creep.** The same sand slope keeps dropping past that point, reaching roughly 25 to 30 m within another 100 to 200 m. Most of the life described below sits well inside that, above the working depth.
 
 ## Depth
@@ -32,7 +32,7 @@ Illahee State Park sits on the Kitsap Peninsula's east shore in Bremerton, on th
 | Feature | Below MLLW | At a -1.35 m low | At a +4.12 m high |
 |---|---|---|---|
 | Pilings, inner pier | 1.8 m | 0.5 m | 5.9 m |
-| Outer slope, working depth | 13.6 m | 12.3 m | 17.7 m |
+| Outer slope, working depth | 13.4 m | 12.1 m | 17.5 m |
 
 ## Current
 

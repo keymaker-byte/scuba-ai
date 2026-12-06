@@ -5,7 +5,7 @@ Shore dive along the boulder jetty that shelters the Coupeville to Port Townsend
 | | |
 |---|---|
 | **Location** | Fort Casey State Park, Whidbey Island, WA. Admiralty Bay, west side of Admiralty Inlet, beside the Coupeville to Port Townsend ferry terminal, five miles south of Coupeville |
-| **Coordinates** | 48.15683, -122.67062 (seabed about 12 m below MLLW), off the jetty, about 95 m south-southeast of the entry |
+| **Coordinates** | 48.15683, -122.67062 (seabed about 11.9 m below MLLW), off the jetty, about 95 m south-southeast of the entry |
 | **Parking coordinates** | 48.157895, -122.670765, the Keystone State Park lot |
 | **Entry point coordinates** | 48.157600, -122.671052, the underwater park beach on the east side |
 | **Type** | Shore |

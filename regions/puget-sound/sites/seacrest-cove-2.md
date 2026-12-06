@@ -5,7 +5,7 @@ Shore dive at Seacrest Park on the West Seattle waterfront, also known as Alki C
 | | |
 |---|---|
 | **Location** | West Seattle, WA. Southwest shore of Elliott Bay on Harbor Avenue SW, at Seacrest Park |
-| **Coordinates** | 47.58932, -122.37826 (seabed about 24 m below MLLW), about 140 m northeast of the entry |
+| **Coordinates** | 47.58932, -122.37826 (seabed about 24.2 m below MLLW), about 140 m northeast of the entry |
 | **Parking coordinates** | 47.588514, -122.380105, curbside along Harbor Avenue SW |
 | **Entry point coordinates** | 47.588696, -122.379871, the beach beside the Marination Ma Kai café |
 | **Type** | Shore |
@@ -35,7 +35,7 @@ Shore dive at Seacrest Park on the West Seattle waterfront, also known as Alki C
 | Feature | Below MLLW | At a -1.31 m low | At a +3.96 m high |
 |---|---|---|---|
 | Honey Bear remains | 8 m | 6.7 m | 12.0 m |
-| Mid-slope at the site coordinate | 24 m | 22.7 m | 28.0 m |
+| Mid-slope at the site coordinate | 24.2 m | 22.9 m | 28.2 m |
 
 ## Current
 

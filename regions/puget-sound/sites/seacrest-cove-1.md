@@ -5,7 +5,7 @@ Shore dive at the southeast end of Seacrest Park on the West Seattle waterfront,
 | | |
 |---|---|
 | **Location** | West Seattle, WA. Southwest shore of Elliott Bay on Harbor Avenue SW, at the southeast end of Seacrest Park |
-| **Coordinates** | 47.588105, -122.376548 (seabed about 21 m below MLLW), about 130 m northeast of the entry |
+| **Coordinates** | 47.588105, -122.376548 (seabed about 20.9 m below MLLW), about 130 m northeast of the entry |
 | **Parking coordinates** | 47.586978, -122.377943, curbside along Harbor Avenue SW beside the cove |
 | **Entry point coordinates** | 47.587370, -122.377862, the rip-rap beach below the concrete seawall ledge |
 | **Type** | Shore |
@@ -38,7 +38,7 @@ Shore dive at the southeast end of Seacrest Park on the West Seattle waterfront,
 | Feature | Below MLLW | At a -1.31 m low | At a +3.96 m high |
 |---|---|---|---|
 | Upper slope, 75 m out | 11 m | 9.7 m | 15.0 m |
-| Mid-slope at the site coordinate | 21 m | 19.7 m | 25.0 m |
+| Mid-slope at the site coordinate | 20.9 m | 19.6 m | 24.9 m |
 | Monolith, about 190 m out | 30 m | 28.7 m | 34.0 m |
 
 ## Current

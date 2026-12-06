@@ -5,7 +5,7 @@ Natural rock reef shore dive on the southeast shore of Bainbridge Island, at the
 | | |
 |---|---|
 | **Location** | Bainbridge Island, WA. Southeast shore, at the mouth of Blakely Harbor, Puget Sound main basin |
-| **Coordinates** | 47.59920, -122.49606 (seabed about 17.5 m below MLLW), about 190 m east of the entry |
+| **Coordinates** | 47.59920, -122.49606 (seabed about 17.2 m below MLLW), about 190 m east of the entry |
 | **Parking coordinates** | 47.598768, -122.498591, on the street along Rockaway Beach Road NE |
 | **Entry point coordinates** | 47.599182, -122.498575, the stairway at the north end of Rockaway Beach Park |
 | **Type** | Shore |

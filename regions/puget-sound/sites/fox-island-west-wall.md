@@ -5,7 +5,7 @@ Shore dive at the end of Kamus Drive on the southwest shore of Fox Island, at th
 | | |
 |---|---|
 | **Location** | Fox Island, WA. End of Kamus Drive, southwest shore of Fox Island at the mouth of Carr Inlet, South Puget Sound |
-| **Coordinates** | 47.239217, -122.632940 (seabed about 16.3 m below MLLW, near the northwest end of the ledge, straight out from the entry), about 89 m from the entry on a bearing of 248° |
+| **Coordinates** | 47.239217, -122.632940 (seabed about 17.0 m below MLLW, near the northwest end of the ledge, straight out from the entry), about 89 m from the entry on a bearing of 248° |
 | **Parking coordinates** | 47.239633, -122.631492, the road shoulder on Kamus Drive just above the turnaround at the bottom of the hill |
 | **Entry point coordinates** | 47.239512, -122.631841, the cobble beach at the end of the road, past the boulders across the road end |
 | **Type** | Shore |
@@ -40,7 +40,7 @@ Shore dive at the end of Kamus Drive on the southwest shore of Fox Island, at th
 | Top of the slope, outer edge of the sand dollar beds | 1 m | Dry | 5.8 m |
 | Turn along the contour toward the ledge | 12 m | 10.6 m | 16.8 m |
 | Top of the ledge | 14 m | 12.6 m | 18.8 m |
-| Dive site coordinate | 16.3 m | 14.9 m | 21.1 m |
+| Dive site coordinate | 17.0 m | 15.6 m | 21.8 m |
 | Base of the ledge | 16.5 m | 15.1 m | 21.3 m |
 | Boiler | 16 to 20 m | 14.6 to 18.6 m | 20.8 to 24.8 m |
 | Slope below the ledge | past 30 m | past 28.6 m | past 34.8 m |

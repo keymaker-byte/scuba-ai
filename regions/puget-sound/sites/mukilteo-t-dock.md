@@ -5,7 +5,7 @@ Shore dive on the Mukilteo waterfront, on the south shore of Possession Sound at
 | | |
 |---|---|
 | **Location** | Mukilteo, WA. South shore of Possession Sound, at its mouth |
-| **Coordinates** | 47.95029, -122.30297 (seabed about 20 m below MLLW), about 100 m north of the entry |
+| **Coordinates** | 47.95029, -122.30297 (seabed about 20.6 m below MLLW), about 100 m north of the entry |
 | **Parking coordinates** | 47.949328, -122.302664, the lot beside the Silver Cloud Inn |
 | **Entry point coordinates** | 47.949416, -122.302541, the beach stairs beside the Silver Cloud Inn |
 | **Type** | Shore |

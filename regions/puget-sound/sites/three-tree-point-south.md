@@ -5,7 +5,7 @@ Shore dive off the Maplewild Avenue street-end beach on the south side of Three 
 | | |
 |---|---|
 | **Location** | Burien, WA. South side of Three Tree Point, East Passage, Puget Sound |
-| **Coordinates** | 47.449284, -122.379016 (seabed about 9 m below MLLW) |
+| **Coordinates** | 47.449284, -122.379016 (seabed about 9.4 m below MLLW) |
 | **Parking coordinates** | 47.450144, -122.378865, the street end beside the access, posted No Parking |
 | **Entry point coordinates** | 47.449970, -122.378898, the Maplewild Avenue beach access at the sharp bend where Maplewild Avenue SW reaches the shoreline at SW 172nd Street |
 | **Type** | Shore |

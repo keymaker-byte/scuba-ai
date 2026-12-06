@@ -5,11 +5,11 @@ A shore dive on the east side of Marrowstone Island, straight into Admiralty Inl
 | | |
 |---|---|
 | **Location** | Nordland, WA. East shore of Marrowstone Island, Fort Flagler Historical State Park, on Admiralty Inlet |
-| **Coordinates** | 48.09127, -122.68855 (seabed about 15 m below MLLW), roughly 300 m east of the entry |
+| **Coordinates** | 48.09127, -122.68855 (seabed about 14.6 m below MLLW), roughly 300 m east of the entry |
 | **Parking coordinates** | 48.091336, -122.693132, the gravel lot at the end of Flagler Road |
 | **Entry point coordinates** | 48.091333, -122.692536, the beach on the north side of the old pier site |
 | **Type** | Shore |
-| **Depth range** | 0 m at the beach to about 15 m below MLLW at the dive coordinate above; the rubble field beyond it runs a couple of metres deeper |
+| **Depth range** | 0 m at the beach to about 14.6 m below MLLW at the dive coordinate above; the rubble field beyond it runs a couple of metres deeper |
 
 ## Getting there
 
@@ -29,7 +29,7 @@ A shore dive on the east side of Marrowstone Island, straight into Admiralty Inl
 
 * **Tide typical range.** Median daily 2.77 m, up to 4.22 m on the year's biggest exchange; 2026 span -1.25 m to +3.16 m.
 * **Tidal swing.** Admiralty Inlet's tide swings a few metres a day here, and because the outer reef sits on an open, gently sloping bottom, that swing moves the working depth several metres between a low and a high.
-* **At the reef point.** The 15 m reef point reads about 13.8 m below the surface at the year's lowest low of -1.25 m, and about 18.2 m at its highest high of +3.16 m.
+* **At the reef point.** The 14.6 m reef point reads about 13.4 m below the surface at the year's lowest low of -1.25 m, and about 17.8 m at its highest high of +3.16 m.
 
 ## Current
 

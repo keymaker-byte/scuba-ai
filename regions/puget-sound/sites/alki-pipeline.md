@@ -5,7 +5,7 @@ Shore dive on the southwest side of Alki Point in West Seattle, off Constellatio
 | | |
 |---|---|
 | **Location** | West Seattle, WA. Southwest side of Alki Point, facing the main basin of Puget Sound |
-| **Coordinates** | 47.569906, -122.416610 (seabed 11.9 m below MLLW, at the end of the pipe); Alki Point lies about 0.7 km northwest |
+| **Coordinates** | 47.569906, -122.416610 (seabed 12.0 m below MLLW, at the end of the pipe); Alki Point lies about 0.7 km northwest |
 | **Parking coordinates** | 47.572237, -122.413031, on the street along Beach Drive SW, east of 63rd Avenue SW |
 | **Entry point coordinates** | 47.572449, -122.413841, the beach in front of the pump station |
 | **Type** | Shore |

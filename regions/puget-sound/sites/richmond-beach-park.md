@@ -5,7 +5,7 @@ Shore dive on the main basin of Puget Sound at Shoreline, just north of Seattle,
 | | |
 |---|---|
 | **Location** | Shoreline, WA. East shore of the main basin of Puget Sound, about 8 km north of downtown Seattle |
-| **Coordinates** | 47.76266, -122.38776 (seabed about 12.3 m below MLLW), about 160 m southwest of the entry |
+| **Coordinates** | 47.76266, -122.38776 (seabed about 12.4 m below MLLW), about 160 m southwest of the entry |
 | **Parking coordinates** | 47.764689, -122.383811, the lot at the bottom of the hill |
 | **Entry point coordinates** | 47.763413, -122.385973, the beach in front of the restrooms and picnic shelter |
 | **Type** | Shore |

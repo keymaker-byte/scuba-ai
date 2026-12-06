@@ -5,7 +5,7 @@ Shore dive off the Fox Island Fishing Pier at Toy Point, the eastern tip of Fox 
 | | |
 |---|---|
 | **Location** | Fox Island, WA. Fox Island Fishing Pier, Toy Point, south end of the Tacoma Narrows, South Puget Sound |
-| **Coordinates** | 47.228130, -122.589701 (seabed about 16.4 m below MLLW, on the face below the shallow southern ledge, directly off the end of the beach trail), about 66 m from the entry on a bearing of 97° |
+| **Coordinates** | 47.228130, -122.589701 (seabed about 15.3 m below MLLW, on the face below the shallow southern ledge, directly off the end of the beach trail), about 66 m from the entry on a bearing of 97° |
 | **Parking coordinates** | 47.228377, -122.591763, the park's paved lot beside the restrooms |
 | **Entry point coordinates** | 47.228206, -122.590572, the cobble beach at the foot of the trail, on the park side of the fence |
 | **Type** | Shore |
@@ -38,7 +38,7 @@ Shore dive off the Fox Island Fishing Pier at Toy Point, the eastern tip of Fox 
 | Top of the shallow southern ledge | 2 m | 0.6 m | 6.8 m |
 | Base of the northern ledge | 7 m | 5.6 m | 11.8 m |
 | Base of the shallow southern ledge | 9 to 12 m | 7.6 to 10.6 m | 13.8 to 16.8 m |
-| Dive site coordinate | 16.4 m | 15.0 m | 21.2 m |
+| Dive site coordinate | 15.3 m | 13.9 m | 20.1 m |
 | Base of the deeper southern ledge, southern ridges | 21 m | 19.6 m | 25.8 m |
 
 ## Current
