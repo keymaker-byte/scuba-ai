@@ -5,7 +5,7 @@ Shore dive beside a former oil dock turned public fishing pier on the east side 
 | | |
 |---|---|
 | **Location** | Vashon Island, WA. Tramp Harbor on the island's east shore, between Ellisport and Portage, on East Passage |
-| **Coordinates** | 47.413650, -122.436302 (seabed about 8.9 m below MLLW), the end of the dock |
+| **Coordinates** | 47.413650, -122.436302 (seabed about 8.6 m below MLLW), the end of the dock |
 | **Parking coordinates** | 47.413148, -122.437767, the small lot in front of the bulkhead and picnic area at the foot of the dock |
 | **Entry point coordinates** | 47.413135, -122.437651, the ladder down the bulkhead to the beach beside the dock |
 | **Type** | Shore |
@@ -33,7 +33,7 @@ Shore dive beside a former oil dock turned public fishing pier on the east side 
 |---|---|---|---|
 | Dock, about 40 m out from the bulkhead | 0.9 m | dries | 5.0 m |
 | Dock, three quarters of the way out | 6.0 m | 4.7 m | 10.1 m |
-| Dock end | 8.9 m | 7.6 m | 13.0 m |
+| Dock end | 8.6 m | 7.3 m | 12.7 m |
 | Slope, about 35 m past the dock end | 12.5 m | 11.2 m | 16.6 m |
 | Slope, about 70 m past the dock end | 16 m | 14.7 m | 20.1 m |
 | Slope, about 150 m past the dock end | 20 m | 18.7 m | 24.1 m |

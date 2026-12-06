@@ -5,11 +5,11 @@ Shore dive at Marina Beach Park in Edmonds, at the southwest end of the Port of 
 | | |
 |---|---|
 | **Location** | Edmonds, WA. West-facing shore of the main basin of Puget Sound, at Marina Beach Park, at the southwest end of the Port of Edmonds marina |
-| **Coordinates** | 47.80441, -122.39792 (seabed about 13 m below MLLW, right where the sand flat gives way to a steep drop-off; the old dock's remnants lie beyond and below it, in 18 to 20 m or more) |
+| **Coordinates** | 47.80441, -122.39792 (seabed about 13.3 m below MLLW, right where the sand flat gives way to a steep drop-off; the old dock's remnants lie beyond and below it, in 18 to 20 m or more) |
 | **Parking coordinates** | 47.804724, -122.394138, the Marina Beach Park lots off Admiral Way |
 | **Entry point coordinates** | 47.804706, -122.394792, the beach at Marina Beach Park |
 | **Type** | Shore |
-| **Depth range** | Roughly 0 to 13 m below MLLW on the sand flat, falling away quickly beyond that to at least 20 m along the old dock line |
+| **Depth range** | Roughly 0 to 13.3 m below MLLW on the sand flat, falling away quickly beyond that to at least 20 m along the old dock line |
 
 ## Getting there
 
@@ -32,7 +32,7 @@ Shore dive at Marina Beach Park in Edmonds, at the southwest end of the Port of 
 
 | Feature | Below MLLW | At a -1.30 m low | At a +3.81 m high |
 |---|---|---|---|
-| Drop-off edge | 13 m | 11.7 m | 16.8 m |
+| Drop-off edge | 13.3 m | 12.0 m | 17.1 m |
 | Old dock remnants | about 19 m | about 17.7 m | about 22.8 m |
 
 ## Current

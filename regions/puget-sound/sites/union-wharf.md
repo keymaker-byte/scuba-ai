@@ -5,11 +5,11 @@ A shore dive on the Port Townsend downtown waterfront, built around the wreckage
 | | |
 |---|---|
 | **Location** | Port Townsend, WA. Port Townsend Bay, on the downtown waterfront |
-| **Coordinates** | 48.11189, -122.75435 (seabed 11.6 m below MLLW), off the abandoned ferry pier and its four pylons, northeast of the current wharf |
+| **Coordinates** | 48.11189, -122.75435 (seabed 11.5 m below MLLW), off the abandoned ferry pier and its four pylons, northeast of the current wharf |
 | **Parking coordinates** | 48.114982, -122.755759, on the street along Water Street and Adams Street |
 | **Entry point coordinates** | 48.114344, -122.755067, the beach at the foot of Adams Street |
 | **Type** | Shore |
-| **Depth range** | 0 m at the beach to about 11.6 m below MLLW off the pylons; the water off the current, smaller Union Wharf runs shallower, about 5 to 8 m below MLLW |
+| **Depth range** | 0 m at the beach to about 11.5 m below MLLW off the pylons; the water off the current, smaller Union Wharf runs shallower, about 5 to 8 m below MLLW |
 
 ## Getting there
 
@@ -33,7 +33,7 @@ A shore dive on the Port Townsend downtown waterfront, built around the wreckage
 | Feature | Below MLLW | At a -1.22 m low | At a +3.04 m high |
 |---|---|---|---|
 | Off the current Union Wharf | 5.8 m | 4.6 m | 8.8 m |
-| Off the ferry pier pylons | 11.6 m | 10.4 m | 14.6 m |
+| Off the ferry pier pylons | 11.5 m | 10.3 m | 14.5 m |
 
 ## Current
 

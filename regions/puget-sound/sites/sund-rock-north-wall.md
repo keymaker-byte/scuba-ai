@@ -5,7 +5,7 @@ Sund Rock North Wall is a rocky point on the west shore of Hood Canal, between H
 | | |
 |---|---|
 | **Location** | Hoodsport, Washington. Hood Canal, west shore, between Hoodsport and Lilliwaup |
-| **Coordinates** | 47.436223, -123.119477 (seabed about 13 m below MLLW, on the wall itself, marked by a white buoy off the north end of the parking area), about 80 m from the entry on a bearing of 047° |
+| **Coordinates** | 47.436223, -123.119477 (seabed about 12.1 m below MLLW, on the wall itself, marked by a white buoy off the north end of the parking area), about 80 m from the entry on a bearing of 047° |
 | **Parking coordinates** | 47.435316, -123.120486, the gated ramp |
 | **Entry point coordinates** | 47.435722, -123.120260, the easy ramp down to the pebble beach by the bench and boulder garden |
 | **Type** | Shore |

@@ -5,7 +5,7 @@ Camano Island State Park sits at the southwest tip of Camano Island, facing Sara
 | | |
 |---|---|
 | **Location** | Camano Island, WA. Southwest tip of the island, on Saratoga Passage, Island County line near Camano Head |
-| **Coordinates** | 48.1183, -122.4910 (seabed about 28.8 m below MLLW) |
+| **Coordinates** | 48.1183, -122.4910 (seabed about 29.5 m below MLLW) |
 | **Parking coordinates** | 48.121571, -122.491212, the Lowell Point day-use lot |
 | **Entry point coordinates** | 48.121080, -122.490984, the Lowell Point beach |
 | **Type** | Shore |
@@ -28,7 +28,7 @@ Camano Island State Park sits at the southwest tip of Camano Island, facing Sara
 
 * **Tide typical range.** Median daily 3.42 m, up to 5.40 m on the year's biggest exchange; 2026 span -1.39 m to +4.16 m.
 * **Tidal swing.** Saratoga Passage swings up to about 5.4 m between high and low water, so depths are given against the MLLW chart datum.
-* **At the dive point.** The 28.8 m dive point reads about 27.4 m below the surface at the year's lowest low of -1.39 m, and about 33.0 m at its highest high of +4.16 m.
+* **At the dive point.** The 29.5 m dive point reads about 28.1 m below the surface at the year's lowest low of -1.39 m, and about 33.7 m at its highest high of +4.16 m.
 
 ## Current
 

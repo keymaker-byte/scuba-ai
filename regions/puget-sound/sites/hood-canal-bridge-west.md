@@ -5,7 +5,7 @@ The west end of the Hood Canal Bridge meets the Olympic Peninsula shore at Shine
 | | |
 |---|---|
 | **Location** | Port Ludlow, WA, at the entrance to Hood Canal, at the west end of the Hood Canal Bridge |
-| **Coordinates** | 47.8659, -122.634821 (seabed 18.7 m below MLLW, on the slope into the boating channel) |
+| **Coordinates** | 47.8659, -122.634821 (seabed 18.2 m below MLLW, on the slope into the boating channel) |
 | **Parking coordinates** | 47.868277, -122.634963, the Shine Tidelands State Park lot at the end of Shine Tidelands State Park Road |
 | **Entry point coordinates** | 47.867908, -122.635022, the park beach north of the bridge |
 | **Type** | Shore |
@@ -29,7 +29,7 @@ The west end of the Hood Canal Bridge meets the Olympic Peninsula shore at Shine
 ## Depth
 
 * **Tide typical range.** Median daily 3.08 m, up to 4.62 m on the year's biggest exchange; 2026 span -1.25 m to +3.57 m.
-* **Tidal swing.** The tide swings over 3 m on a typical day here: the 18.7 m dive area reads about 17.5 m at the year's lowest low and about 22.3 m at its highest high.
+* **Tidal swing.** The tide swings over 3 m on a typical day here: the 18.2 m dive area reads about 17.0 m at the year's lowest low and about 21.8 m at its highest high.
 
 ## Current
 

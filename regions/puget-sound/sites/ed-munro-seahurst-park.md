@@ -5,7 +5,7 @@ Shore dive off the long sand and cobble beach of Ed Munro Seahurst Park in Burie
 | | |
 |---|---|
 | **Location** | Burien, WA. Main basin of Puget Sound, about 2.6 km north of Three Tree Point, facing Vashon Island |
-| **Coordinates** | 47.479262, -122.366517 (seabed about 9 m below MLLW), the shallow end of the barge, about 220 m west-northwest of the entry |
+| **Coordinates** | 47.479262, -122.366517 (seabed about 10.0 m below MLLW), the shallow end of the barge, about 220 m west-northwest of the entry |
 | **Parking coordinates** | 47.477705, -122.362877, the lower beach lot at the foot of Seahurst Park Road |
 | **Entry point coordinates** | 47.478341, -122.363888, the beach directly in front of the lower lot, where the stream crosses the beach |
 | **Type** | Shore |
@@ -21,7 +21,7 @@ Shore dive off the long sand and cobble beach of Ed Munro Seahurst Park in Burie
 ## Navigation and landmarks
 
 * **Out from the stream.** Swim directly out, due west, from where the stream crosses the beach. A small eelgrass bed lies on the gentle sand slope in front of the stream mouth.
-* **To the barge.** Descend to about 11 m below MLLW and turn north, following that contour. The remains of the barge lie north of the stream, the shallow end at about 9 m and the deep end at about 12 m. The barge has largely rotted away, so look for low timbers and debris on the sand rather than a hull.
+* **To the barge.** Descend to about 11 m below MLLW and turn north, following that contour. The remains of the barge lie north of the stream, the shallow end at about 10 m and the deep end at about 12 m. The barge has largely rotted away, so look for low timbers and debris on the sand rather than a hull.
 * **If it is not found.** Reaching about 12 m without sighting the barge means it lies inshore or behind; turn back along the contour or surface and reset from the stream mouth.
 * **Sea pen field.** North of the barge the sand carries a field of large orange sea pens, the best ground on the site.
 * **The deep slope.** North of the eelgrass the sand descends steadily, and seaward of the barge it steepens, passing 20 m within a short swim.
@@ -34,7 +34,7 @@ Shore dive off the long sand and cobble beach of Ed Munro Seahurst Park in Burie
 
 | Feature | Below MLLW | At a -1.32 m low | At a +4.04 m high |
 |---|---|---|---|
-| Barge, shallow end | 9 m | 7.7 m | 13.0 m |
+| Barge, shallow end | 10.0 m | 8.7 m | 14.0 m |
 | Barge search contour | 11 m | 9.7 m | 15.0 m |
 | Barge, deep end | 12 m | 10.7 m | 16.0 m |
 | Deep sand slope | 24 m | 22.7 m | 28.0 m |

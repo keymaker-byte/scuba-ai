@@ -5,7 +5,7 @@ Shore dive on the Mukilteo waterfront, on the shoreline south of Elliott Point i
 | | |
 |---|---|
 | **Location** | Mukilteo, WA. South of Elliott Point, Possession Sound, Mukilteo Lighthouse Park (formerly Mukilteo State Park) |
-| **Coordinates** | 47.9466, -122.3093 (seabed about 21 m below MLLW), about 107 m from the entry on a bearing of 275° |
+| **Coordinates** | 47.9466, -122.3093 (seabed about 21.7 m below MLLW), about 107 m from the entry on a bearing of 275° |
 | **Parking coordinates** | 47.946282, -122.307248, the lot near the traffic circle |
 | **Entry point coordinates** | 47.946514, -122.307873, off the beach near the restrooms and the traffic circle at the park's south end |
 | **Type** | Shore |

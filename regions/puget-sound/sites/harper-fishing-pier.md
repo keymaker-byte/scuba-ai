@@ -5,7 +5,7 @@ Shore dive off the Port of Bremerton's public fishing pier at Harper, on Yukon H
 | | |
 |---|---|
 | **Location** | Harper, Port Orchard, WA. Southwest corner of Yukon Harbor, central Puget Sound, opposite Blake Island |
-| **Coordinates** | 47.522573, -122.517997 (seabed about 4.3 m below MLLW), the float at the end of the pier |
+| **Coordinates** | 47.522573, -122.517997 (seabed about 4.2 m below MLLW), the float at the end of the pier |
 | **Parking coordinates** | 47.522111, -122.519716, the small lot beside the head of the pier on SE Southworth Drive |
 | **Entry point coordinates** | 47.522023, -122.519617, the beach beside the base of the pier, below the seawall |
 | **Type** | Shore |
@@ -33,7 +33,7 @@ Shore dive off the Port of Bremerton's public fishing pier at Harper, on Yukon H
 
 | Feature | Below MLLW | At a -1.30 m low | At a +4.04 m high |
 |---|---|---|---|
-| Pier end float | 4.3 m | 3.0 m | 8.3 m |
+| Pier end float | 4.2 m | 2.9 m | 8.2 m |
 | Barbara G and small wreck | 7 m | 5.7 m | 11.0 m |
 | Bottle field | 12 m | 10.7 m | 16.0 m |
 

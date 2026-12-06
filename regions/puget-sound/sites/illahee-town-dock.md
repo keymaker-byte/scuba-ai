@@ -5,11 +5,11 @@ Illahee Town Dock is a Port of Illahee community pier and boat ramp on the Kitsa
 | | |
 |---|---|
 | **Location** | Bremerton, Washington (Illahee). East shore of the Kitsap Peninsula, on the Port Orchard reach across from Bainbridge Island, at the foot of Ocean View Boulevard NE off Illahee Road NE |
-| **Coordinates** | 47.612796, -122.593710 (seabed 14.0 m below MLLW), about 180 m out past the dock and the tire reef |
+| **Coordinates** | 47.612796, -122.593710 (seabed 13.8 m below MLLW), about 180 m out past the dock and the tire reef |
 | **Parking coordinates** | 47.612655, -122.596508, the public lot at the dock |
 | **Entry point coordinates** | 47.612635, -122.596063, the boat ramp at the Port of Illahee dock |
 | **Type** | Shore |
-| **Depth range** | 0 to about 14 m below MLLW along the dock, reef and outer slope normally worked; the bottom continues more gently beyond that, reaching roughly 19 to 22 m within another 100 to 300 m |
+| **Depth range** | 0 to about 13.8 m below MLLW along the dock, reef and outer slope normally worked; the bottom continues more gently beyond that, reaching roughly 19 to 22 m within another 100 to 300 m |
 
 ## Getting there
 
@@ -22,7 +22,7 @@ Illahee Town Dock is a Port of Illahee community pier and boat ramp on the Kitsa
 
 * **The dock and pilings.** Freshly rebuilt in 2025. Swim out along its south side, clear of fishing lines from anglers on the pier above.
 * **The tire reef.** Sits roughly 100 to 160 m out, where the bottom runs about 6 to 9 m below MLLW. Bound clumps of tires, a dozen or two tires each, run in lines connected by rope, many of them partly buried in the sand.
-* **Past the reef.** The sand continues out past the tires to the site's usual working depth, about 14 m, roughly 210 m out, then keeps dropping more gently from there.
+* **Past the reef.** The sand continues out past the tires to the site's usual working depth, about 13.8 m, roughly 210 m out, then keeps dropping more gently from there.
 
 ## Depth
 
@@ -32,7 +32,7 @@ Illahee Town Dock is a Port of Illahee community pier and boat ramp on the Kitsa
 | Feature | Below MLLW | At a -1.35 m low | At a +4.12 m high |
 |---|---|---|---|
 | Tire reef | 7.7 m | 6.4 m | 11.8 m |
-| Outer slope, working depth | 14.0 m | 12.7 m | 18.1 m |
+| Outer slope, working depth | 13.8 m | 12.5 m | 17.9 m |
 
 ## Current
 

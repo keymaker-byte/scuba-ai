@@ -5,7 +5,7 @@ Shore dive at Sunrise Beach Park, north of Gig Harbor on the west shore of Colvo
 | | |
 |---|---|
 | **Location** | Gig Harbor, WA. Sunrise Beach Park, Colvos Passage, South Puget Sound |
-| **Coordinates** | 47.347656, -122.555600 (seabed about 11.7 m below MLLW, mid wall at its north end, offshore of the deformed tree), about 190 m from the entry on a bearing of 170° |
+| **Coordinates** | 47.347656, -122.555600 (seabed about 11.0 m below MLLW, mid wall at its north end, offshore of the deformed tree), about 190 m from the entry on a bearing of 170° |
 | **Parking coordinates** | 47.349611, -122.557409, the park's unpaved lot above the beach |
 | **Entry point coordinates** | 47.349331, -122.556020, the cobble beach at the foot of the trail, beside the shed and the log retaining wall |
 | **Type** | Shore |
@@ -36,7 +36,7 @@ Shore dive at Sunrise Beach Park, north of Gig Harbor on the west shore of Colvo
 | Feature | Below MLLW | At a -1.30 m low | At a +4.16 m high |
 |---|---|---|---|
 | Top of the wall | 8.5 m | 7.2 m | 12.7 m |
-| Mid wall, dive site coordinate | 11.7 m | 10.4 m | 15.9 m |
+| Mid wall, dive site coordinate | 11.0 m | 9.7 m | 15.2 m |
 | Base of the wall | 15.0 m | 13.7 m | 19.2 m |
 | Boulder slope, below the north end | 24.0 m | 22.7 m | 28.2 m |
 

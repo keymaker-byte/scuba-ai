@@ -5,7 +5,7 @@ Shore dive at Sunnyside Beach Park in Steilacoom, on the South Puget Sound shore
 | | |
 |---|---|
 | **Location** | Steilacoom, WA. Sunnyside Beach Park, Chambers Creek Road, South Puget Sound |
-| **Coordinates** | 47.178264, -122.592200 (seabed about 11.9 m below MLLW, on the sand bottom past the foot of the slope, at the depth of the junction box and the sunken boats), about 150 m from the entry on a bearing of 284° |
+| **Coordinates** | 47.178264, -122.592200 (seabed about 12.1 m below MLLW, on the sand bottom past the foot of the slope, at the depth of the junction box and the sunken boats), about 150 m from the entry on a bearing of 284° |
 | **Parking coordinates** | 47.177167, -122.589993, the park's pay lot on the west side of Chambers Creek Road, beside the railroad tracks |
 | **Entry point coordinates** | 47.177940, -122.590275, the beach in front of the Wind Pavilion and shower at the south end of the park |
 | **Type** | Shore |

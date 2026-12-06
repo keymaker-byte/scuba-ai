@@ -5,7 +5,7 @@ The east end of the Hood Canal Bridge stands on a line of concrete piers running
 | | |
 |---|---|
 | **Location** | Port Gamble, WA. The entrance to Hood Canal, at the east end of the Hood Canal Bridge |
-| **Coordinates** | 47.854001, -122.6135 (seabed 9.9 m below MLLW, at the outermost pier of the east approach) |
+| **Coordinates** | 47.854001, -122.6135 (seabed 10.0 m below MLLW, at the outermost pier of the east approach) |
 | **Parking coordinates** | 47.856744, -122.607336, the boat ramp parking lot at the end of Whitford Road NE in Salsbury Point County Park |
 | **Entry point coordinates** | 47.856147, -122.608656, the beach at the southwest boundary of Salsbury Point County Park |
 | **Type** | Shore |
@@ -30,7 +30,7 @@ The east end of the Hood Canal Bridge stands on a line of concrete piers running
 ## Depth
 
 * **Tide typical range.** Median daily 3.08 m, up to 4.62 m on the year's biggest exchange; 2026 span -1.25 m to +3.57 m.
-* **Tidal swing.** The tide swings over 3 m on a typical day here: the 9.9 m dive area reads about 8.7 m at the year's lowest low and about 13.5 m at its highest high.
+* **Tidal swing.** The tide swings over 3 m on a typical day here: the 10.0 m dive area reads about 8.8 m at the year's lowest low and about 13.6 m at its highest high.
 
 ## Current
 
