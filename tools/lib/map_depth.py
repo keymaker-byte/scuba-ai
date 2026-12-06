@@ -15,8 +15,8 @@ source finer than the tile answers inside it. The viewer reads, at any point, th
 there. Lower zooms are means of the base zoom.
 
 Two ways to read a pixel, giving the same answer. Around Bonaire, every pixel is the depth tool's
-own answer_on(). Elsewhere a tile reads the NCEI DEM, the NCEI to GSC seam and the GSC DEM the way
-answer_on() reads them, a row of pixels at a time: the tiles' pixels through their decoded blocks,
+own answer_on(). Elsewhere a tile reads the NCEI DEM, the NCEI to GSC seam, the GSC DEM and GEBCO's global
+grid the way answer_on() reads them, a row of pixels at a time: the tiles' pixels through their decoded blocks,
 OpenStreetMap's coastline and VDatum's sub-region polygons by row crossings, NAVD 88's height above
 MLLW bilinear between the exact figure every LATTICE pixels. Sample pixels of every source and lake
 are read back through answer_on() before the layer's description is written, so the two cannot
@@ -56,8 +56,9 @@ CHECK_MIN_DEPTH = 0.5   # m: check pixels at least this deep, where the depth to
 # tide, and none on NONE. Index 0 is no water.
 WATER_TIDES = [None, datums.MLLW, datums.CHS, datums.NONE]
 WATER_OF = {k: i for i, k in enumerate(WATER_TIDES) if k}
-# GEBCO's grid, on mean sea level, answers only past Bonaire's 1970s soundings, where the depth tool
-# adds no tide: its pixels are drawn as the sea with no tide, a 30 cm tide well inside a 460 m grid.
+# GEBCO's grid, on mean sea level, answers past Bonaire's 1970s soundings and offshore past the NCEI
+# and GSC DEMs, where no tide family stands behind it: its pixels are drawn as the sea with no tide,
+# a tide of a few metres at most well inside a 460 m grid over water hundreds of metres deep.
 WATER_OF[datums.MSL] = WATER_OF[datums.NONE]
 LAKE0 = len(WATER_TIDES)      # blue LAKE0 + k: the k-th lake of the table
 EMPTY = 255                   # a lake outline with no level: never drawn
@@ -375,11 +376,13 @@ class Reader:
     # -- the row way: NCEI, the NCEI to GSC seam and the GSC DEM --
 
     def rows(self, z, x, y, lats, lons, inside, onland):
-        """Elsewhere: NCEI where it answers, then the seam past its edge, then the GSC DEM. Finer
-        than the GSC DEM's zoom only NCEI and the seam are kept, so a GSC pixel is read there only
-        where the seam may reach it."""
+        """Elsewhere: NCEI where it answers, then the seam past its edge, then the GSC DEM, then
+        GEBCO's global grid at sea where neither DEM holds data. Finer than the GSC DEM's zoom only
+        NCEI and the seam are kept, so a GSC pixel is read there only where the seam may reach it,
+        and a GEBCO pixel at its own zoom alone."""
         vals, kinds, zooms, srcs = [0] * 65536, bytearray(65536), bytearray(65536), {}
         gsc_kept = z <= SOURCE_ZOOM[gsc.NAME]
+        gebco_kept = z <= SOURCE_ZOOM[chain.gebco.NAME]
         S, W, N, E = tile_box(z, x, y)
         cells = {(math.ceil(la / TILE_DEG) * TILE_DEG, math.floor(lo / TILE_DEG) * TILE_DEG)
                  for la in (S + 1e-9, N - 1e-9) for lo in (W + 1e-9, E - 1e-9)}
@@ -450,14 +453,24 @@ class Reader:
                                 vals[i], kinds[i], zooms[i] = v, w_, SOURCE_ZOOM[chain.Ncei.name]
                                 srcs[i] = chain.Ncei.name
                             continue
+                if onland[i]:
+                    continue
                 # the GSC DEM, with the seam past NCEI's edge
-                if onland[i] or not (g_in[0] <= lat <= g_in[2] and g_in[1] <= lon <= g_in[3]):
-                    continue
-                may_seam = seam_possible and seam_blocks[(py // LATTICE, px // LATTICE)]
-                if not gsc_kept and not may_seam:
-                    continue
-                ge = gt.fast(*gsc.pixel(gt, lat, lon))
+                ge = None
+                if g_in[0] <= lat <= g_in[2] and g_in[1] <= lon <= g_in[3]:
+                    may_seam = seam_possible and seam_blocks[(py // LATTICE, px // LATTICE)]
+                    if not gsc_kept and not may_seam:
+                        continue
+                    ge = gt.fast(*gsc.pixel(gt, lat, lon))
                 if ge is None:
+                    # GEBCO's global grid, the depth tool's last source: at sea where neither DEM
+                    # holds data, as far offshore as the coverage reaches
+                    if gebco_kept:
+                        gz = chain.gebco.elevation(lat, lon)[0]
+                        v = encode(-gz) if gz is not None and gz < 0 else 0
+                        if v:
+                            vals[i], kinds[i], zooms[i] = v, WATER_OF[datums.MSL], SOURCE_ZOOM[chain.gebco.NAME]
+                            srcs[i] = chain.gebco.NAME
                     continue
                 here, name = -ge, gsc.NAME
                 if may_seam and ge < 0:

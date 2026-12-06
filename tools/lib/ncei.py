@@ -272,21 +272,45 @@ class _Rows:
 
     def __init__(self, ring_sets, S=-90.0, N=90.0):
         self.edges, self.buckets, self.rows = [], {}, {}
-        for rings in ring_sets:
+        for p, rings in enumerate(ring_sets):
             for r in rings:
                 for a, b in zip(r, r[1:] + r[:1]):
                     if a[1] == b[1] or max(a[1], b[1]) < S or min(a[1], b[1]) > N:
                         continue
-                    self.edges.append((a[0], a[1], b[0], b[1]))
+                    self.edges.append((a[0], a[1], b[0], b[1], p))
                     for k in range(int(min(a[1], b[1]) // self.BAND), int(max(a[1], b[1]) // self.BAND) + 1):
                         self.buckets.setdefault(k, []).append(len(self.edges) - 1)
 
     def crossings(self, lats):
-        """For each latitude, the sorted longitudes where it crosses an edge."""
+        """For each latitude, the sorted longitudes where it crosses the boundary of the union of
+        the polygons: the inside of any one of them is inside. OpenStreetMap's land comes cut into
+        pieces that overlap along each cut, so a point in the overlap lies inside two pieces, and an
+        even count of crossings over every edge would read it as outside."""
         ks = range(int(min(lats) // self.BAND), int(max(lats) // self.BAND) + 1)
         edges = [self.edges[i] for i in {i for k in ks for i in self.buckets.get(k, ())}]
-        return [sorted(ax + (lat - ay) * (bx - ax) / (by - ay)
-                       for ax, ay, bx, by in edges if (ay > lat) != (by > lat)) for lat in lats]
+        out = []
+        for lat in lats:
+            xs = sorted((ax + (lat - ay) * (bx - ax) / (by - ay), p)
+                        for ax, ay, bx, by, p in edges if (ay > lat) != (by > lat))
+            if len({p for _, p in xs}) < 2:
+                out.append([x for x, _ in xs])
+                continue
+            # each polygon's own inside by its parity; the union changes where the count of
+            # polygons holding the point goes from 0 to 1 or 1 to 0
+            held, n, row = set(), 0, []
+            for x, p in xs:
+                if p in held:
+                    held.discard(p)
+                    n -= 1
+                    if n == 0:
+                        row.append(x)
+                else:
+                    held.add(p)
+                    n += 1
+                    if n == 1:
+                        row.append(x)
+            out.append(row)
+        return out
 
     def inside_px(self, Y, lon):
         """Whether a point on JOIN_ZOOM pixel row Y lies inside."""
