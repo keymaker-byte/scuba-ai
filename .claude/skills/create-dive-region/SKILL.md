@@ -3,59 +3,57 @@ name: create-dive-region
 description: This skill should be used when the user asks to create a new region steering file, write up a diving region, add a region folder to the workspace, or document a new diving region. Covers identifying the region's extent, the mandatory deep research pass, following the canonical region template, and the bookkeeping a new region needs.
 ---
 
-# Create a region file
+# Create a region
 
-Produce three files in `regions/<slug>/`, each matching its template at the bottom of this skill: `<slug>.md`, the region file; `<slug>-site-conventions.md`, what every site file here follows; and `<slug>-planning-conventions.md`, what every dive planned here is checked against. Plus a `sites/` subfolder that stays empty until the first site file is written into it, and the bookkeeping entries that make the region discoverable. This skill is almost entirely a research task and getting that research right is what makes every site written into this region afterward trustworthy.
+Write three files in `regions/<slug>/` from the templates below (`<slug>.md`, `<slug>-site-conventions.md`, `<slug>-planning-conventions.md`), an empty `sites/` folder, and the bookkeeping. This is mostly research, and that research is what makes every site written here afterward trustworthy.
 
-## 1. Identify and size the region
+## 1. Size the region
 
-A region is the extent over which one set of conventions holds: every site in it shares the same diving conditions, the same tools, and the same planning. Before researching in depth, decide whether the area the user named is that extent, or should be smaller or larger.
+A region is the extent over which one set of conventions holds: the same datum and tide source (or none), the same current type and tools, and the same planning factors in the same order.
 
-- **Name it.** If the user names a region too loosely to identify a specific, boundable body of water, ask which one before anything else. A region folder covers something nameable and bounded.
-- **Test it against the conventions.** Across the whole area, check with a first pass of research: the same depth datum and tide source, or none; the same current type, worked out by the same method and tools; and the same planning factors in the same order.
-- **Too large.** If parts of the area fail that test (a tidal coast and an inland lake, an ocean-facing reach and a sheltered inlet that plan in a different order, a stretch outside the current model's coverage), propose splitting it along that line. A smaller difference that keeps the same tools and planning order stays inside the region as a named subarea section, the way a reach with its own slack behaviour does.
-- **Too small.** If the area would share every convention with an existing region in `regions/` or its natural neighbours, propose widening it, or adding its sites to that existing region.
-- **Grouping by conditions.** A region can group by conditions rather than geography, such as a state's deep lakes, as long as the conventions hold across all of it.
-- **Confirm.** Present the proposed extent, what it includes and excludes, and the reason in conventions terms, and wait for the user before the full research pass.
+- **Name it.** If the user's area is too loose to name a bounded body of water, ask first.
+- **Test it.** A first research pass checks those conventions across the whole area.
+- **Too large.** Where part fails the test (a tidal coast and an inland lake, an ocean-facing reach and a sheltered inlet that plan in a different order, a stretch outside the current model's coverage), propose a split along that line. A smaller difference that keeps the same tools and order stays inside as a named subarea section.
+- **Too small.** Where it shares every convention with an existing region or its neighbours, propose widening it or joining that region.
+- **By conditions.** A region can group by conditions rather than geography, such as a state's deep lakes, as long as the conventions hold.
+- **Confirm.** Present the extent, what it includes and excludes, and the reason in conventions terms, and wait for the user.
 
-## 2. Research pass — mandatory, deep, and done before drafting
+## 2. Research, before drafting
 
-This is the bulk of the work. Run a comprehensive web search, including region's own tourism board, parks or marine sanctuary authority, local dive shops, and regional dive forums.
+Search wide: the tourism board, the parks or marine sanctuary authority, local dive shops and regional dive forums. Every page is read by the Web access steps; one that fails them all is noted and the research goes on. At minimum, find:
 
-Research should find at minimun:
-
-- The region's geography: dimensions, how it connects to neighbouring water, and any sub areas, basins or reaches worth naming and placing.
-- Typical water temperature through the year, at depth and at the surface if they diverge sharply, and what drives visibility here, with a sense of when it tends to run best or worst.
-- The region's overall character. What kind of diving this is and what actually dominates conditions, tide, wind, open ocean swell, or something else. 
-- What actually decides a dive here, for this region's own hydrography. For each factor that can end a dive, the value it ends it at, with enough research behind it to set its go, marginal and no go limits.
-- The wind climate where the region is compact enough to have one, what blows, when, and which entries it blows offshore at, and where swell comes from. 
-- The region's current type (tidal, wind driven, or none), the stations and model behind a tidal current, the local sources. 
-- The region's datum, and whether a region-only tool in `tools/` applies here, and to what: a numbered condition in planning. And which websites (a regional forum, a site catalog, an archived guide, a park authority) belong in its research sources. The workspace-wide tools (`depth.md`, `tide.md`, `current.md`, `shore_exposure.md`, `forecast.md`, `satellite_viz.md`, `logbook.md` and `site_info.md`) run in every region, so the research checks only that the region falls inside their coverage and finds anything specific about how they read here.
-- Local dive shops and air fills.
-- The local emergency number and every operating hyperbaric recompression chamber that could plausibly serve this region.
-
-Every page is read by the Web access steps. One that fails all of them is noted, the research goes on, and it is listed in the closing report.
+- **Geography.** Dimensions, connections to neighbouring water, and any sub areas, basins or reaches worth naming.
+- **Water.** Temperature through the year (at depth and surface where they diverge), what drives visibility, and when it runs best and worst.
+- **Character.** What kind of diving this is and what dominates conditions: tide, wind, ocean swell or something else.
+- **What ends a dive.** Each such factor and the values that set its go, marginal and no go limits, for this region's hydrography.
+- **Wind and swell.** Where the region is compact enough to have one wind climate: what blows, when, which entries it blows offshore at, and where swell comes from.
+- **Current type.** Tidal, wind driven or none, with the stations, model and local sources behind it.
+- **Datum, tools and sources.** The datum; any region-only tool in `tools/` and the planning factor it reads; the websites (a forum, a site catalogue, an archived guide, a park authority) that belong in the research sources. The workspace-wide tools run everywhere, so check only that the region falls inside their coverage and anything specific about how they read here.
+- **Shops.** Local dive shops and air fills.
+- **Emergency.** The local emergency number and every operating recompression chamber that could plausibly serve the region.
 
 ## 3. Write the files
 
-Follow each file's template at the bottom of this skill for structure and section order. Omit a section the template marks optional only when the region genuinely has nothing for it. Name a tool by its file, `tool_name.md`, wherever it is used, never by its script or a command; the tool's own file holds how to run it. The conventions files hold only what is specific to the region: the workspace-wide tools, and how they are run, live in the `create-dive-site` and `create-dive-plan` skills, and a region names one only for a region-specific rule about how it reads there. Every region-only tool and source lives in the convention that uses it: each tool in its own **Tool** bullet, and the websites under a **Web Sources** bullet, one sub-bullet each. Leave the "Sites currently covered" table with its header row only; the `create-dive-site` skill adds a row there the first time a site is written into this region.
+- **Follow the templates.** Structure and section order as written; drop an optional section only when the region has nothing for it.
+- **Name a tool by its file,** `tool_name.md`, never its script or a command.
+- **Conventions hold only what is region-specific.** A workspace-wide tool is named only for a region-specific rule about how it reads there. Each region-only tool goes in its own Tool bullet in the convention that uses it, and the websites under Web Sources, one sub-bullet each.
+- **Sites table.** Leave "Sites currently covered" with its header row only.
 
-## 4. Bookkeeping, once the files exist
+## 4. Bookkeeping
 
-A new region isn't done until it's discoverable from both places that index it. A row in the README's own "Regions currently covered" table: the region name linking to `regions/<slug>/<slug>.md`, and a brief description. An entry in `map/data.js`'s top-level `regions` object, keyed by the region's folder slug:
+- **README.** A row in "Regions currently covered": the region name linking to `regions/<slug>/<slug>.md`, and a brief description.
+- **Map.** An entry in `map/data.js`'s top-level `regions` object, keyed by the folder slug:
 
-```json
-"<region-slug>": {
-  "name": "<region display name, matching the README table>",
-  "file": "regions/<region-slug>/<region-slug>.md"
-}
-```
-
-A site's `region` field is only a lookup key into this object; `map.html` reads a site's region name and steering-file link from here rather than deriving either from the slug. Keep both the README table and this entry current whenever a region is added or its display name or file path changes.
+  ```json
+  "<region-slug>": {
+    "name": "<region display name, matching the README table>",
+    "file": "regions/<region-slug>/<region-slug>.md"
+  }
+  ```
 
 ## 5. Closing report
 
-Close the run in chat with the files written and the bookkeeping done, then every unreachable page: its URL, what each Web access step gave, and the section of the files it would have fed. An unreached page behind the Emergency section comes first, since a missing chamber is the gap that matters most.
+In chat: the files written, the bookkeeping done, then every unreachable page with its URL, what each Web access step gave, and the section it would have fed, any behind the Emergency section first, since a missing chamber is the gap that matters most.
 
 ## Templates
 
