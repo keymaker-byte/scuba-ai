@@ -1711,6 +1711,25 @@ window.MAP_DATA = {
       }
     },
     {
+      "slug": "day-island-wall",
+      "name": "Day Island Wall",
+      "region": "puget-sound",
+      "type": "shore",
+      "file": "regions/puget-sound/sites/day-island-wall.md",
+      "site": {
+        "lat": 47.24302,
+        "lon": -122.564984
+      },
+      "parking": {
+        "lat": 47.242901,
+        "lon": -122.562685
+      },
+      "entry": {
+        "lat": 47.242965,
+        "lon": -122.563544
+      }
+    },
+    {
       "slug": "ed-munro-seahurst-park",
       "name": "Ed Munro Seahurst Park",
       "region": "puget-sound",
