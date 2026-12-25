@@ -45,18 +45,19 @@ A nonprofit, user-contributed database of about 8,000 dive sites worldwide. Hist
 
 ### PNW Diving
 
-A regional community site of about 240 dive sites: a page per site with its pin, facing, a guidebook write-up and its latest report, and a home page table of every site's latest visibility report. Historical and recent.
+A regional community site of about 240 dive sites: a page per site with its pin, facing, a guidebook write-up and its newest reports, and a home page table of every site's latest visibility report. Historical and recent.
 
-- **robots.txt is held to.** The sitemap, the home page and each site page, `pnwdiving.com/<slug>`, are read as served. The report bodies under `/*/reports` and the reports API the visibility map calls are disallowed and never read, nor reached by a headless browser.
+- **Pages as served.** The sitemap, the home page and each site's `pnwdiving.com/<slug>/visibility`, all allowed by robots.txt, are read as the server writes them. That page holds the write-up and the site's newest reports, four at most. The older ones load in a browser alone, from the operator's own database, which is never read.
 - **The catalogue.** Every slug with a `/visibility` page beside it, from the sitemap. No pins: found with `search`.
 - **A record.** The page's pin, place, facing, driving destination, linked resources (a parking pass), nearby sites, and write-up split at its headings and dated.
-- **Recent.** The page's latest report (visibility, dive date, the diver's words), with the home page table's reports from its nearby sites, dated by their age reckoned from the fetch.
+- **Recent.** Every report kept for the site: visibility, dive date and the diver's words, then where the diver filled them in the maximum depth, bottom time, temperatures, splash time, observed slack, the current station planned on and a note on the current. A time marked "about" is the diver's estimate, or carries no word on its accuracy. A depth logged in metres is left out, since the page doesn't say which unit it is stored in. With them come the home page table's reports from its nearby sites, dated by their age reckoned from the fetch.
 - **Feed.** `feed` prints the home page table, freshest first: the water around a site with no report of its own.
-- **The data.** `tools/db/site_info/pnwdiving/`: `catalogue.json`, one file per site page, and `feed.json`. Code: `tools/lib/pnwdiving.py`.
+- **Kept reports.** Each download adds the page's reports to `reports/<slug>.json`, an edited report taking its new words, so a site's history builds from the first run. Reports that come and go between two runs are missed. `recent --days 3650` prints everything kept. No diver's name, photo or comment is saved.
+- **The data.** `tools/db/site_info/pnwdiving/`: `catalogue.json`, one file per site page, `feed.json`, and `reports/`. Code: `tools/lib/pnwdiving.py`.
 
 ## The cache
 
-One JSON file per download under `tools/db/site_info/<source>/`, with its fetch time, and every answer prints its age. A copy is reread after `catalogue_hours` (24) for a catalogue, `record_hours` (24) for a record, `recent_hours` (3) for reports; a source's own subsection overrides any of them (`site_info.pnwdiving.recent_hours`). `--refresh` downloads again; deleting a source's folder refetches everything.
+One JSON file per download under `tools/db/site_info/<source>/`, with its fetch time, and every answer prints its age. A copy is reread after `catalogue_hours` (24) for a catalogue, `record_hours` (24) for a record, `recent_hours` (3) for reports; a source's own subsection overrides any of them (`site_info.pnwdiving.recent_hours`). `--refresh` downloads again; deleting a source's folder refetches everything except PNW Diving's kept reports, which no download brings back: keep its `reports/` folder.
 
 ## Configuration
 

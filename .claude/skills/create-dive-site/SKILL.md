@@ -65,7 +65,7 @@ Three passes, each finished before the next.
 `logbook.md`, `site_info.md`, then every tool the site conventions' Region Specific Research names. Done when each has answered or been reported as failed.
 
 - **`logbook.md`.** The site's dives, by name and logged position; a dive matching only one of the two is checked, and confirmed with the user when unclear. Their depths, times, temperatures, visibility, current felt and notes feed every section.
-- **`site_info.md`.** `record --file`: the site's record in every community source. Keep those whose description is this site, confirmed with the user when unclear. Where a source finds none or the wrong site, look by hand with `near --file` and `search` over every name variant, and name the right record beside `--file`. They give a second pin, entry, parking, landmarks, access, life and hazards.
+- **`site_info.md`.** `record --file`: the site's record in every community source. Keep those whose description is this site, confirmed with the user when unclear. Where a source finds none or the wrong site, look by hand with `near --file` and `search` over every name variant, and name the right record beside `--file`. They give a second pin, entry, parking, landmarks, access, life and hazards. Then `recent --file --days 3650`: every diver report the tool holds for the site, for the current felt, observed slack, temperatures, visibility by season, life and hazards.
 
 ### 4.2 Region sources
 

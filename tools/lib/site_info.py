@@ -126,10 +126,11 @@ def fetched_text(epoch, tz):
 class Report(dict):
     """One report: `site` (the site's name at the source), `date` (a local date, or None where the
     source gives none), `viz` (the visibility in metres, as reported), `text` (what the diver wrote),
-    and `nearby`, True for a neighbouring site's report shown beside the site's own."""
+    `details` (lines of the dive's own figures, where the source keeps them), and `nearby`, True for a neighbouring site's report shown beside the site's own."""
 
-    def __init__(self, site, date, viz="", text="", nearby=False):
-        super().__init__(site=site, date=date, viz=viz or "", text=text or "", nearby=nearby)
+    def __init__(self, site, date, viz="", text="", nearby=False, details=()):
+        super().__init__(site=site, date=date, viz=viz or "", text=text or "", nearby=nearby,
+                         details=list(details))
 
 
 # ---------------------------------------------------------------- units and geometry
