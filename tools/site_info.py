@@ -183,6 +183,7 @@ def report_line(r, today):
     out = [f"    {head}"]
     if r["viz"]:
         out.append(f"      viz: {r['viz']}")
+    out += [f"      {line}" for line in r["details"]]
     if r["text"]:
         out.append(f"      {r['text']}")
     return out

@@ -1,18 +1,21 @@
 """PNW Diving (pnwdiving.com), a regional community dive site: a page per dive site with
-its pin, its facing, a guidebook write-up and the latest diver report, and on the home page a table of
+its pin, its facing, a guidebook write-up and its divers' reports, and on the home page a table of
 every site's latest visibility report over the last week or so.
 
-What is read, and what is not, follows the line the operator draws in robots.txt: the sitemap, the home
-page and each site's own page (`/<slug>`) are allowed and read as served, the data the server renders
-into the page. The full report bodies under `/*/reports` are disallowed and never read, nor the reports
-API the page's map calls from the browser.
+What is read is what the server writes into an ordinary page that robots.txt allows: the sitemap, the
+home page and each site's `/<slug>/visibility`, which holds the same site document as `/<slug>` and the
+site's newest reports, four of them. The older ones reach a browser alone, from the operator's own
+database; that database is never read here.
 
 Kept under tools/db/site_info/pnwdiving/: `catalogue.json`, every dive site's slug from the sitemap (a
 site is a slug with a `/visibility` page beside it); one file per site page read, `<slug>.json`, the
-page's own site document; and `feed.json`, the home page table."""
+page's own site document and its reports; `feed.json`, the home page table; and `reports/<slug>.json`,
+every report ever read there, by its ID, added to on each download and never expired: the one file here
+that a new download cannot bring back."""
 import html as H
 import json
 import re
+import urllib.parse
 from datetime import datetime, timedelta, timezone
 
 from lib import site_info
@@ -78,9 +81,95 @@ def _age_days(s):
     return None
 
 
+# What is kept of a report: the dive and its conditions, no diver's name, account, photo or comment.
+REPORT_KEYS = ("DiveDate", "InsertDate", "Visibility", "Description", "DayOrNight", "SplashTime",
+               "SplashTimeAccurate", "ObservedSlackTime", "ObservedSlackTimeAccurate", "TideCurrentStation",
+               "TideCurrentNote", "MaxDepth", "OriginalDepthUnits", "BottomTime", "DepthTemp", "ShallowTemp")
+
+
+def _is_report(r):
+    """A diver's report, not one of the maps or photo sets listed among them, nor one marked private."""
+    return (isinstance(r, dict) and bool(r.get("id")) and r.get("ReportType") != "Map" and not r.get("Secret")
+            and bool(r.get("Visibility") or r.get("Description")))
+
+
+def _number(x):
+    try:
+        n = float(x)
+    except (TypeError, ValueError):
+        return None
+    return n if n > 0 else None
+
+
+def _celsius(x):
+    """A water temperature in celsius. The record's unit field names what the diver typed, not what is
+    stored, so the figure itself tells: no dive is in water over 35 °C, nor under 35 °F."""
+    n = _number(x)
+    return None if n is None else n if n < 35 else (n - 32) / 1.8
+
+
+def _details(r):
+    """The dive's own figures as lines: the dive, then the current as the diver met it."""
+    dive, current = [], []
+    if r.get("DayOrNight"):
+        dive.append(r["DayOrNight"].lower())
+    depth = _number(r.get("MaxDepth"))
+    if depth and r.get("OriginalDepthUnits", "ft") in ("ft", ""):
+        dive.append(f"max {depth * site_info.FT:.1f} m")
+    if _number(r.get("BottomTime")):
+        dive.append(f"{_number(r['BottomTime']):g} min")
+    for key, where in (("DepthTemp", "at depth"), ("ShallowTemp", "in the shallows")):
+        c = _celsius(r.get(key))
+        if c is not None:
+            dive.append(f"{c:.1f} °C {where}")
+
+    def clock(key):
+        return ("" if r.get(f"{key}Accurate") == "Yes" else "about ") + r[key]
+    if r.get("SplashTime"):
+        current.append(f"splash {clock('SplashTime')}")
+    if r.get("ObservedSlackTime"):
+        current.append(f"slack observed {clock('ObservedSlackTime')}")
+    if r.get("TideCurrentStation"):
+        current.append(f"planned on {site_info.metric(r['TideCurrentStation'])}")
+    if r.get("TideCurrentNote"):
+        current.append(f"note: {_one_line(r['TideCurrentNote'])}")
+    return [f"{k}: {', '.join(v)}" for k, v in (("dive", dive), ("current", current)) if v]
+
+
+def _saved_path(slug):
+    return site_info.DB / PnwDiving.key / "reports" / (urllib.parse.quote(slug, safe="") + ".json")
+
+
+def _saved(slug):
+    """{id: report}, every report kept for the site."""
+    path = _saved_path(slug)
+    if not path.exists():
+        return {}
+    try:
+        doc = json.loads(path.read_text())
+        if not isinstance(doc, dict):
+            raise ValueError("not a set of reports")
+        return doc
+    except (OSError, ValueError) as e:
+        raise Failed(f"PNW Diving saved reports of {slug}: {path} does not read ({e}); "
+                     "it holds reports the site no longer serves, so it is left as it is")
+
+
+def _save(slug, reports):
+    """Adds the page's reports to those kept, a report edited since taking its new words."""
+    kept = _saved(slug)
+    merged = {**kept, **reports}
+    if merged != kept:
+        path = _saved_path(slug)
+        path.parent.mkdir(parents=True, exist_ok=True)
+        tmp = path.with_suffix(".tmp")
+        tmp.write_text(json.dumps(merged, ensure_ascii=False, indent=1))
+        tmp.replace(path)
+
+
 class PnwDiving:
     """PNW Diving: about 240 sites, each with a write-up
-    and its latest diver report, and the home page's feed of recent visibility."""
+    and its divers' reports, and the home page's feed of recent visibility."""
     key = "pnwdiving"
     name = "PNW Diving"
     home = HOME
@@ -102,19 +191,28 @@ class PnwDiving:
             raise Refused(f"PNW Diving lists no dive site '{slug}'; find it with search")
 
         def fetch():
-            url = f"{HOME}/{slug}"
+            url = f"{HOME}/{slug}/visibility"
             page = site_info.http(url, f"PNW Diving page {slug}").decode("utf-8", errors="replace")
             v = _state(page, f"page {slug}", url).get("visibilityData") or {}
             doc = v.get("siteDocument")
             if not isinstance(doc, dict):
                 raise Failed(f"PNW Diving page {slug}: no site document in the page; its layout moved ({url})")
+            if not isinstance(v.get("siteRecords"), list):
+                raise Failed(f"PNW Diving page {slug}: no reports in the page; its layout moved ({url})")
+            reports = {r["id"]: {k: r[k] for k in REPORT_KEYS if r.get(k) not in (None, "")}
+                       for r in v["siteRecords"] if _is_report(r)}
+            _save(slug, reports)
             keep = ("Lat", "Long", "DrivingLat", "DrivingLong", "City", "Regions", "Facing", "Resources",
                     "AuthoritativeReviewContent", "LatestVisibility", "LatestDiveDate", "LatestDescription",
                     "internalLinks")
             return {"name": v.get("diveSiteDisplayName") or doc.get("id") or slug,
                     "history": v.get("visHistorySummaryText") or "",
+                    "reports": reports,
                     **{k: doc.get(k) for k in keep}}
-        return site_info.cached(self.key, slug, max_hours, fetch, refresh)
+        data, fetched = site_info.cached(self.key, slug, max_hours, fetch, refresh)
+        if "reports" not in data:  # a copy from before the reports were kept
+            data, fetched = site_info.cached(self.key, slug, max_hours, fetch, True)
+        return data, fetched
 
     def record(self, slug, refresh=False):
         d, fetched = self._page(slug, site_info.hours(self.key, "record"), refresh)
@@ -152,10 +250,17 @@ class PnwDiving:
     def recent(self, slug, tz, refresh=False):
         d, fetched = self._page(slug, site_info.hours(self.key, "recent"), refresh)
         out = []
-        if d.get("LatestVisibility") or d.get("LatestDescription"):
-            sec = (d.get("LatestDiveDate") or {}).get("seconds")
-            date = datetime.fromtimestamp(int(sec), timezone.utc).astimezone(tz).date() if sec else None
-            out.append(Report(d["name"], date, site_info.metric(H.unescape(d.get("LatestVisibility") or "")),
+
+        def day(stamp):
+            sec = (stamp or {}).get("seconds")
+            return datetime.fromtimestamp(int(sec), timezone.utc).astimezone(tz).date() if sec else None
+        reports = {**_saved(slug), **d["reports"]}
+        for r in sorted(reports.values(), key=lambda r: r.get("InsertDate") or 0, reverse=True):
+            out.append(Report(d["name"], day(r.get("DiveDate")),
+                              site_info.metric(H.unescape(r.get("Visibility") or "")),
+                              _one_line(r.get("Description") or ""), details=_details(r)))
+        if not out and (d.get("LatestVisibility") or d.get("LatestDescription")):
+            out.append(Report(d["name"], day(d.get("LatestDiveDate")), site_info.metric(H.unescape(d.get("LatestVisibility") or "")),
                               _one_line(d.get("LatestDescription") or "")))
         nearby = {n.get("name") for n in ((d.get("internalLinks") or {}).get("nearbySites") or []) if n.get("name")}
         nearby |= {n.get("id") for n in ((d.get("internalLinks") or {}).get("nearbySites") or []) if n.get("id")}
