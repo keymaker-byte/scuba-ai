@@ -3153,6 +3153,25 @@ window.MAP_DATA = {
         "lat": 47.533386,
         "lon": -122.216313
       }
+    },
+    {
+      "slug": "possession-point-fingers",
+      "name": "Possession Point Fingers",
+      "region": "puget-sound",
+      "type": "shore",
+      "file": "regions/puget-sound/sites/possession-point-fingers.md",
+      "site": {
+        "lat": 47.906648,
+        "lon": -122.376215
+      },
+      "parking": {
+        "lat": 47.908187,
+        "lon": -122.377535
+      },
+      "entry": {
+        "lat": 47.906997,
+        "lon": -122.376733
+      }
     }
   ]
 };
