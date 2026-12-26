@@ -2262,6 +2262,25 @@ window.MAP_DATA = {
       }
     },
     {
+      "slug": "point-hudson",
+      "name": "Point Hudson",
+      "region": "puget-sound",
+      "type": "shore",
+      "file": "regions/puget-sound/sites/point-hudson.md",
+      "site": {
+        "lat": 48.11544,
+        "lon": -122.75062
+      },
+      "parking": {
+        "lat": 48.116414,
+        "lon": -122.751558
+      },
+      "entry": {
+        "lat": 48.115995,
+        "lon": -122.751183
+      }
+    },
+    {
       "slug": "point-white-dock",
       "name": "Point White Dock (Crystal Springs Pier)",
       "region": "puget-sound",
